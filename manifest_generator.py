@@ -51,15 +51,15 @@ BUILD_DIR = os.path.abspath("dist\\AstroBasics")
 OUTPUT_FILE = os.path.join(BUILD_DIR, "manifest.json")
 
 EXCLUDE_DIRS = [
-    'update_cache', 'autosave', 'analysis_export', 'created chart exports',
-    'saves', '__pycache__','pyqtgraph','my_plugins_z']
+    'update_cache', 'autosave', 'analysis_export', 'created chart exports','_internal/bak/','bak',
+    'saves', '__pycache__','pyqtgraph','my_plugins_z', 'update_cache']
 
 EXCLUDE_FILES = ['manifest.json','education_weights_config.json','csi_weights_prefs.json', 
-    'life_curve_prefs.json','muhurta_advanced_prefs.json', 'de440s.bin',
-    'custom_astro_rules.db','.just_updated',
+    'life_curve_prefs.json','muhurta_advanced_prefs.json', 'de440s.bin','debug.txt',
+    'custom_astro_rules.db','.just_updated','astro_tabs_session.json','life_activity_module.pyd',
     'custom_astro_rules.db-shm','custom_astro_rules.db-wal','custom_astro_rules.db',
     'icon.ico', 'astro_settings.json', 'custom_vargas.json',
-    'apply_update.bat', 'apply_update.sh', 'licence.txt', 'license.txt',
+    'apply_update.bat', 'apply_update.sh', 'licence.txt', 'license.txt',"__init__.py",
     '.hash_cache.json', 'unins000.exe', 'unins000.dat', 'custom_astro_rules.json',
     'voting_info.py', 'updates_info.py','installer_splash.gif']
 

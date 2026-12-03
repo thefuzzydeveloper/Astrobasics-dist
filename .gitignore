@@ -20,3 +20,14 @@ dist/AstroBasics/ephe/de440s.bin
 dist/AstroBasics/_internal/my_plugins_z/gender_evaluator.pyd
 AstroBasics-Setup.spec
 installer_splash.gif
+dist/AstroBasics/custom_astro_rules.db-shm
+dist/AstroBasics/custom_astro_rules.db
+dist/AstroBasics/custom_astro_rules.db-wal
+dist/AstroBasics/astro_settings.json
+dist/AstroBasics/_internal/better_braces.pyd
+dist/AstroBasics/_internal/bak/
+dist/AstroBasics/_internal/dynamic_settings_modules/life_activity_module.pyd
+dist/AstroBasics/_internal/dynamic_settings_modules/life_curve_prefs.json
+dist/AstroBasics/my_plugins/
+dist/AstroBasics/update_cache/
+dist/AstroBasics/debug.txt

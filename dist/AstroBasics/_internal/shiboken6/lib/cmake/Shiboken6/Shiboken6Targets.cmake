@@ -62,6 +62,21 @@ add_library(Shiboken6::libshiboken SHARED IMPORTED)
 set_target_properties(Shiboken6::libshiboken PROPERTIES
   INTERFACE_COMPILE_DEFINITIONS "Py_LIMITED_API=0x030a0000;NDEBUG"
   INTERFACE_INCLUDE_DIRECTORIES "${_IMPORT_PREFIX}/shiboken6/include/shiboken6"
+  _qt_sbom_cydx_bom_serial_number_uuid "f4712f43-d4ad-5500-8d38-b07148a65d4d"
+  _qt_sbom_cydx_external_bom_link "urn:cdx:f4712f43-d4ad-5500-8d38-b07148a65d4d/1#SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1"
+  _qt_sbom_cydx_external_urn_bom_version "1"
+  _qt_sbom_cydx_v1_6_document_json_relative_path "share/sbom/shiboken6/shiboken6-6.12.1.cdx.json"
+  _qt_sbom_entity_type "LIBRARY"
+  _qt_sbom_package_name "libshiboken"
+  _qt_sbom_package_version "6.12.1"
+  _qt_sbom_spdx_id "SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1"
+  _qt_sbom_spdx_relative_installed_repo_document_path "share/sbom/shiboken6/shiboken6-6.12.1.spdx"
+  _qt_sbom_spdx_repo_document_namespace "https://qt.io/spdxdocs/shiboken6-6.12.1-host-windows-amd64-target-windows-msvc-amd64-de696cb1-7ff0-5bea-a3c0-5fb6716ea544"
+  _qt_sbom_spdx_repo_project_name_lowercase "shiboken6"
+  _qt_sbom_spdx_v2_document_json_relative_path "share/sbom/shiboken6/shiboken6-6.12.1.spdx.json"
+  _qt_sbom_spdx_v2_document_tag_value_relative_path "share/sbom/shiboken6/shiboken6-6.12.1.spdx"
+  _qt_sbom_spdx_v2_external_document_ref "DocumentRef-shiboken6-925e112545a1"
+  _qt_sbom_spdx_v2_external_spdx_id "DocumentRef-shiboken6-925e112545a1:SPDXRef-Package-shiboken6-library-libshiboken-925e112545a1"
 )
 
 # Load information for each installed configuration.
