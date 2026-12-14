@@ -1,9 +1,9 @@
 {
-  "version": "v2026.12.14_1544",
-  "releaseNotes": "Added Hindu Calendar UI and details in dashas, Enahnced overall interface",
+  "version": "v2026.12.14_1552",
+  "releaseNotes": ".",
   "url": "https://raw.githubusercontent.com/thefuzzydeveloper/Astrobasics-dist/refs/heads/main/dist-android/upload_to_github/bundle.zip",
-  "checksum": "f9596cc321ed65e50cd25813b70db383ee7de8e6de5d6658997fd160d39e512f",
-  "signature": "YGSQxmjzqGvfG50w14PT2YoQXoUcPzVCc5Ka5o34ekoinTvtYLhsPeYf8S2lvSvY9MDdrFANZxhjtsw9EK0sEwNr6jua+3wEgFluGIUPUEM83k+rzHI+nGHnvnaDe8YQDHbrQi3wLK2GHZdfCu3TNuShXT1/99wyD7W9gIjJF+gr5H8SVPyZoKWMg4hv1D5YLif3SHntN+qY/B4yh2s9HHadtW1ArG7fs5xhnDHK9QX6t5rPiaAUOdwANLK0dhKM5qXMRrmKW8tT6PWj2ASEA0tH0c5nkbumo2pE8Hh//2uuZ0omYuJSG4jEpBCrHTSIZaDZBikmXkJzuRLv0xkmeg==",
+  "checksum": "6053a6156f93793cfeacb15eea0e9ce0f618a69b4b1b9ae823208b4c24ed0d68",
+  "signature": "ag1iIoDiKkJ4Fzv3jV/J8+kgp1IRQvcHYFCb5xPzyMJO7nyv+TnHJpC6ehrl8MeLzVQoefeysabi56dABrseJaiF8H8kKWBVUyeXlJ3s1rbL2CJIsa0AGFZGSYGkoXVcf9vBPg3wPIX8sXIbgbShCynPuFq9ZGn+/0fL47TaMQCM1fNgIcVzDh/DuIaQWIJo4zDkpZdBC/eBBC6bTonZkpFvwbO+YurCtCpT/U6SmxYabCmxHRz01UR7TvCo+nQuCMVAwJ7l3o66HK4AQ0NQwwYqZjh2nUmngX6mmM7fwSOAkvoN3N20VJdV1hXtugYkjcmxOYxJWBZSqs/DyVp1zQ==",
   "websiteUrl": "https://thefuzzydeveloper.github.io/Astrobasics-website/",
   "requiresNativeUpdate": false
 }
