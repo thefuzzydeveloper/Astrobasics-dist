@@ -1,9 +1,9 @@
 {
-  "version": "v2026.12.14_1913",
+  "version": "v2026.12.14_1923",
   "releaseNotes": ".",
   "url": "https://raw.githubusercontent.com/thefuzzydeveloper/Astrobasics-dist/refs/heads/main/dist-android/upload_to_github/bundle.zip",
-  "checksum": "2df6bedc94118299e9e7d7d5f0af68e9a4be4a395d6592417f12b774d44a9fc3",
-  "signature": "k8sk3rN5eF8vKXq/Z9oQWBt0Z4aHyOWWppu9vwNGH64A4YhQKDR+5UZ6mu8dDjcUsxnQb0bRMy7R5ifuYYKOK1VT+JaYck/734Euklu4uDchsWbvRhpfvs4GN3+syIT6oJFtUHJyckaiNY47g79DUytt0eCo3WcCBmPf001nXhIVgOmN7cnSEcopihx8gQeSnTky58O7TZIdUIiM6tCy6MZwYxoOcQxzQlOXqfSXPjVsAHkO2debv9B53X5JHFGJSVvI5NIxp4SxLR3KHPlXls6LNZUtl4MbYOATaFfqhGoNh4crAIxWek3Fnb2LDSkmbVxxxMmJY8bHQ4jz7T6OwQ==",
+  "checksum": "e33e7a0f407db8f1818fbd0d780dd7b1345416b20ffb4be53ff532bfaa1bcbec",
+  "signature": "NnDreJ5ZNUsy0oKRIUrxnS/X+OyYQ04rVVA+1FjQp7upbL3qAZuBpZgJhp+Xp6XaHw13oJRCry9NL63bWRLHKy1+UveyN67t/iNnaAm8y4PBzCovTidSQZOL5CkNP19lXT816qa360KGcYIOtuQt4NFwdxAN+bDfc9PGSRE+aYmPsmpnoNJ1g7n3bgddjwgDScaEMKMg4eQR6nPalk+kLQ9K2446craP+9a4YgKhbpfHBIkwuWfkInENV//pP2qZu/y2nvaiZWGwn0jYrIVxL4fLNRBQ+YP9rTlkzt1JIWNm85x8gBEdmkRveGYqAk7rXK/7GaxLuDRvSSZ6WvGtKQ==",
   "websiteUrl": "https://thefuzzydeveloper.github.io/Astrobasics-website/",
   "requiresNativeUpdate": false
 }
