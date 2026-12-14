@@ -1,8 +1,8 @@
 {
-    "version": "1.6.8",
-    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t</p>\n\t</div>",
+    "version": "1.6.9",
+    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
-        "AstroBasics.exe": "f62c597e0b75fcff0607ad4226e2f16e97763db9dfe4c7f4ab121755bb80eaed",
+        "AstroBasics.exe": "f0bf842818c54712aa1d335d07e1b9945be5916ddbc8464793786e51a385d385",
         "libnovas.dll": "5464e086f937f1e5f49f6e365b57381b02a6bcfde4bc07fc526a24763585468c",
         "libnovas.so": "d0681206a51656596444cf7820d54fa257b170afde62aa95326dbf3d818082b6",
         "refresh_astrobasics.exe": "d8568bc2445a5a1c3b6d30d6ba671d59c0be1ca6e02a6399293f08c66e66883d",
@@ -23,7 +23,7 @@
         "_internal/api-ms-win-crt-time-l1-1-0.dll": "62c84cda927c88f21e66cd2d5d9b733df2150fd8d307e038b34157dcea7c91b6",
         "_internal/api-ms-win-crt-utility-l1-1-0.dll": "0753a798e211e23c49f574677c2c7caf866685bda6d59ab68ba2d3743ecfd65e",
         "_internal/astro_engine.pyd": "f9be1e3c600c8c95a5f821cbe7f4d6cb5efe2c15db83b71c413f64fa000fb676",
-        "_internal/base_library.zip": "95d00d52fe86d22ea758bc00f8f015145fcc36c2d3f664ef6cb5c8916e75ec01",
+        "_internal/base_library.zip": "bc093c664d575ee436b7eb2ebc510c1328d5f1e53b65bad190996c5b8d884de8",
         "_internal/chart_renderer.pyd": "2180c2b2d3a2c214f77873496bb894104e219b80d4a8ed1aee7be3c1b6262a8f",
         "_internal/custom_vargas.pyd": "d32012d2842d225ca301ee88ef4683265eae166a51f9a89cf678ef7d1ba18c64",
         "_internal/dark_theme.qss": "dd8e65e705d122d55c02f53df0ba736c539123846f32752f8247a7dafd5aaa55",
@@ -95,7 +95,7 @@
         "_internal/dynamic_settings_modules/vishmottari_module.pyd": "19589e9924253b1105d87e818ca4075942e7b6d3a50c17c35a22638f76df3332",
         "_internal/dynamic_settings_modules/yoga_explorer_plugin.pyd": "7cd50feab8cae85a61b73dce2f1438c0e4989bc70227df06434ca69c8d2555d9",
         "_internal/dynamic_settings_modules/zz_logger_module.pyd": "4beabe35b34e9ac47af688cf7612446d3c902c4a968430d226ecb16c008c04a7",
-        "_internal/dynamic_settings_modules/z_updater.pyd": "7fda731534869726856417546868b600908d91f81724ba15ceb95943f55eed1d",
+        "_internal/dynamic_settings_modules/z_updater.pyd": "f17a697da35ca417ccdc6965741dfcf42cc97e66d1ef4534869c036de8f17c36",
         "_internal/fonts/NotoSansDevanagari-Variable.ttf": "14ec4af41f27482216d1c2229f417ff9b1425e1babb014e57d1d40d03229853e",
         "_internal/helpers/app_lifecycle.pyd": "5ddb6db33c65a3505fcff0aeb5e24efab7a6f9dd180cabe08fbf057973b22e16",
         "_internal/helpers/chart_cache.pyd": "c00bb4e8269e50629b5d31496a63a911c4770f65667a11da01b182f2ab957177",
@@ -801,5 +801,5 @@
         "_internal/_delete_me/Mukta-Regular.ttf": "2958e4af564507df2a856164df6f9978dacb03f999a4f34a0c269dc8a4de9688",
         "_internal/_delete_me/NotoSansDevanagari-Regular.ttf": "609d7fe0b6b02e5fb4e3961142bb75b6069f60ec19894960c6a159bbedf68636"
     },
-    "signature": "j/KMwEWDCrNL4yznTNXZgLhn8HweYEXg6uUgwiBEexhvmvPrp8LNZpfPkQuC7FY4WCEKQGMr/ByRF8liY3VVDw=="
+    "signature": "lbrJmFd8kxhNjAD5errJG2RWc8UJX57GNNNY0H+++IOT2ty2CEiD8APkzutd1JXqsxXG5bpE+NaeULpAaEnDAw=="
 }
