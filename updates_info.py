@@ -1,8 +1,5 @@
 # updates_info.py
-
 from types import resolve_bases
-
-
 v1_4_105 = """
 	<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;">
 		<h2 style="color: #2563EB; margin-bottom: 5px; margin-top: 0;">Whats changed? MAJOR UPDATE!</h2>
@@ -377,7 +374,6 @@ v1_6_4 = """
 		</p>
 	</div>
 """
-
 v1_6_5 = """
 	<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;">
 		<h2 style="color: #2563EB; margin-bottom: 5px; margin-top: 0;">Whats changed?</h2>
@@ -387,7 +383,6 @@ v1_6_5 = """
 		</p>
 	</div>
 """
-
 v1_6_6 = """
 	<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;">
 		<h2 style="color: #2563EB; margin-bottom: 5px; margin-top: 0;">Whats changed?</h2>
@@ -397,13 +392,23 @@ v1_6_6 = """
 		</p>
 	</div>
 """
-
 v1_6_7 = """
 	<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;">
 		<h2 style="color: #2563EB; margin-bottom: 5px; margin-top: 0;">Whats changed?</h2>
 		<hr style="background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;">
 		<p style="margin-bottom: 14px;">
 			<b style="color: #059669;">[+]</b> <b>Added discovery mode!</b><br>
+		</p>
+	</div>
+"""
+v1_6_8 = """
+	<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;">
+		<h2 style="color: #2563EB; margin-bottom: 5px; margin-top: 0;">Whats changed?</h2>
+		<hr style="background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;">
+		<p style="margin-bottom: 14px;">
+			<b style="color: #059669;">[+]</b> <b>Added discovery mode!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>
 		</p>
 	</div>
 """

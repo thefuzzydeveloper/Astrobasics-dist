@@ -10,6 +10,7 @@ QWidget {
     font-weight: bold; /* Forces ALL text to be bold in Dark Mode */
 }
 * {
+    font-family: "{UI_FONT}";
     selection-background-color: #00FFFF;
     selection-color: #000000;
 }
@@ -257,6 +258,8 @@ QTabBar::tab:hover:!selected {color: #00FFFF;}
 TOOLTIPS
 ========================================== */
 QToolTip, QLabel#chartTooltip {
+    font-family: "{UI_FONT}";
+    font-size: {BASE_FONT}px;
     background-color: #0D0914;
     color: #00FFFF;
     border: 1px solid #FF00FF;

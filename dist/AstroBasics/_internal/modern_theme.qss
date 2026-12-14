@@ -9,6 +9,7 @@ QWidget {
     background-color: #F8FAFC; 
 }
 * {
+    font-family: "{UI_FONT}";
     selection-background-color: #E2E8F0;
     selection-color: #0F172A;
 }
@@ -374,6 +375,8 @@ QTabBar::tab:selected {
 TOOLTIPS
 ========================================== */
 QToolTip, QLabel#chartTooltip {
+    font-family: "{UI_FONT}";
+    font-size: {BASE_FONT}px;
     background-color: #FDFDFD;
     color: #222222;
     border: 1px solid #BBBBBB;

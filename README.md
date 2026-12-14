@@ -1,12 +1,10 @@
+<!-- README.md -->
 <div align="center">
 
   <!-- APP ICON & HEADER -->
   <a href="https://thefuzzydeveloper.github.io/Astrobasics-website/">
     <img src="https://raw.githubusercontent.com/thefuzzydeveloper/Astrobasics-dist/main/icon.ico" alt="AstroBasics Icon" width="110" height="110" style="border-radius: 12px;" />
   </a>
-
-  # 🌌 AstroBasics Diamond Chart Pro
-  ### *Offline Vedic Astrology Desktop & Mobile Suite*
 
   🌐 **Official Web Portal**: [https://thefuzzydeveloper.github.io/Astrobasics-website/](https://thefuzzydeveloper.github.io/Astrobasics-website/)
 
@@ -38,12 +36,9 @@
 </div>
 
 ---
-## 📦 About Distribution
 
 This repository (`Astrobasics-dist`) serves as the official distribution hub for pre-compiled binaries, installers, and public releases of **AstroBasics Diamond Chart Pro**.
 THIS REPO DOES NOT CONTAIN SOURCE FILES OF ASTROBASICS.
-
-### 🚀 Direct Download Links
 
 - 🖥️ **Windows Desktop Installer:** [Download `AstroBasics-Setup.exe`](https://github.com/thefuzzydeveloper/Astrobasics-dist/releases/download/v-final-installer/AstroBasics-Setup.exe)
 
@@ -53,7 +48,6 @@ THIS REPO DOES NOT CONTAIN SOURCE FILES OF ASTROBASICS.
 
 ---
 
-### 🛡️ Release Integrity & Security
 - **Zero Telemetry**: AstroBasics runs without background tracking, analytics, or ads (network requirements related exceptions are mentioned in section 5 of EULA).
 
 - **OS Vault Protection**: Saved charts and session state are secured via native OS Credential Vault hardware encryption.
