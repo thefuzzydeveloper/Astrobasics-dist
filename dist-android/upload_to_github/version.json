@@ -1,9 +1,9 @@
 {
-  "version": "v2026.12.14_1403",
-  "releaseNotes": "Added hindu calendar UI style",
+  "version": "v2026.12.14_1410",
+  "releaseNotes": "General bug fixes and performance enhancements.",
   "url": "https://raw.githubusercontent.com/thefuzzydeveloper/Astrobasics-dist/refs/heads/main/dist-android/upload_to_github/bundle.zip",
-  "checksum": "02f36152f79d4205fa70dbe956564269d7db8b1e17f2f21ca9ef1ed46fc763c1",
-  "signature": "RYvDjW27shTBP4wRok/jjVkcGQHM9TFZ3/SOpNcGnbFpHzbmT9f/PLp7G8wmdj6BWsXy1EPDU/WtilhtmDsjx4VivAcsq7T49JlMQ4EwdKOMkDAdg1syYhWMtHyR+bTwaTHKiXO5vHcdcstTQEWvcECg7DzlsuMwOlK4t4P/RVH92I8gnrnl8kTw5Yas6XDEb/8owuK3K8nH20NtstLsywDP+kNmkYj5KIQYqOK++2SIyQOE39lGTbnKQ2w1DwPeCsMIMDfyYRUITdheRSEyL1FvfQ75EBAv3PfzQxjA+cKw3Rf8wqvAT5MTsd6Yq3ybX4nLbsbhZY0JNq7B6Qs8DA==",
+  "checksum": "1b0dffd28a99d02d96212d4758a505895bfad95adc354888c64659be6ef4e3a1",
+  "signature": "bX8+Ewlk3tgLYLKrcd+GodGkVRILnuSH+LtuPQyvX32bRCmeXORISRII7ZYN5CZc1SUydTIia4BSLBZGLrlULhnZvXCZc0HSh/EJQtleOE2XvZEFYk73y/Z3bZ1XEodH3RHyLaeezdIGEpqjTktKw+HzFWNvmBAb5+hQaCr6B7rjSqFBRQ4JxIV3+61iAdzz9wK3odWjxYw7XXpZ1JBEk+OOUM2W7rMTcp5kBenMpomMKY8dJh6JTtgks/qytXzTBGxXSep0vLo+FcJ+SWigYPVIqgM0ynwRdtyujnUqJmEZhDPks/cDKcEwy/RkKHz1/F1c/72rHQqi4rdgftta/Q==",
   "websiteUrl": "https://thefuzzydeveloper.github.io/Astrobasics-website/",
   "requiresNativeUpdate": false
 }
