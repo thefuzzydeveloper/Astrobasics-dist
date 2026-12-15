@@ -6080,5 +6080,8 @@
   "Vikram Pad (A3)": "विक्रम पद (A3)",
   "Vyanjanaamsa": "व्यंजनांश",
   "Vyaya Pad (A12)": "व्यय पद (A12)",
-  "Yoni (Animal Totem)": "योनि (पशु प्रतीक)"
+  "Yoni (Animal Totem)": "योनि (पशु प्रतीक)",
+  "Ashtottari applies in Krishna Paksha": "अष्टोत्तरी कृष्ण पक्ष में लागू होती है",
+  "Ashtottari requires Krishna Paksha": "अष्टोत्तरी के लिए कृष्ण पक्ष आवश्यक है",
+  "Paksha could not be determined from Sun/Moon longitudes": "सूर्य/चंद्र अंशों से पक्ष निर्धारित नहीं हो सका"
 }

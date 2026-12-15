@@ -1,8 +1,8 @@
 {
-    "version": "1.7.2",
-    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed updater stalling on updates!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed partial translation!</b><br>\n\t\t</p>\n\t</div>",
+    "version": "1.7.3",
+    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed updater stalling on updates!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dark mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dasha Module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed partial translation!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
-        "AstroBasics.exe": "81513d7aafb9e83ef4b04aab86ea43b8c184e86403eb6543ec7f1c9a2f1f3b5a",
+        "AstroBasics.exe": "4f98565f85a5636994b2089a84e1cdace212ff712f8c8347d7badd061ace9d66",
         "libnovas.dll": "5464e086f937f1e5f49f6e365b57381b02a6bcfde4bc07fc526a24763585468c",
         "refresh_astrobasics.exe": "d8568bc2445a5a1c3b6d30d6ba671d59c0be1ca6e02a6399293f08c66e66883d",
         "_internal/animation.pyd": "4af9edf2d5f5451c73371dc9c9b48f9b19992d856e66728df3cadbd901ea6435",
@@ -22,11 +22,11 @@
         "_internal/api-ms-win-crt-time-l1-1-0.dll": "62c84cda927c88f21e66cd2d5d9b733df2150fd8d307e038b34157dcea7c91b6",
         "_internal/api-ms-win-crt-utility-l1-1-0.dll": "0753a798e211e23c49f574677c2c7caf866685bda6d59ab68ba2d3743ecfd65e",
         "_internal/astro_engine.pyd": "e4993793dfb699291325d70c3fa8ccbdaf5f94db369a54698e0c983e3a3793dd",
-        "_internal/base_library.zip": "c9ffe2bdfa620ca0ab9b11f694b72c2573b6c24edaaa3674a4e20684cb12f6e7",
+        "_internal/base_library.zip": "81fd257a955ab861e2e7248c78d1bdf817c43698cd5bc1d203f93c0cf19b67cb",
         "_internal/chart_renderer.pyd": "4ac312758e840a975773f70c684b8710c408574106c56b4eb7b10dba71dad711",
         "_internal/custom_vargas.pyd": "a6c921d46cf7c2d8f390895061b5e9adc133d18cf9e0f340ae482854cca2b20e",
         "_internal/dark_theme.qss": "9bac3a819c1e810be243f03a41743dbdd9004de7caf512d8e726f45fcb6db287",
-        "_internal/discovery_dialog.pyd": "8334899f39cc851f066022ac3fa800e98380fb014aae790a299a3eefcda453c9",
+        "_internal/discovery_dialog.pyd": "c31755736ad3f436eb6e73af9a9f4295e828c236c086a064fabdeea2d2709d9d",
         "_internal/entry.pyd": "8025520a585673b67b0afb2c1bf9896b6d2c9688e933dc0c646d85f886d56e50",
         "_internal/help_content.pyd": "7cf863975d5facd04681259bf632650a551e59b9382f54b621e7da8a2a13ebc5",
         "_internal/kshaurakarma_engine.pyd": "8386ed61ec459ba8914a797c05cef78e39ff5eb691ddd62aeeb2606ba07be395",
@@ -74,7 +74,7 @@
         "_internal/dynamic_settings_modules/chart_rectification_module.pyd": "faa5d146cfc4825be9a44544341c0e0c6e89fd649b47961463adc2c0b0c53802",
         "_internal/dynamic_settings_modules/composite_strength_module.pyd": "0281cfe1993eebd295725e2b109d151534644ae110dc66ec2ee44adfc3f7ced9",
         "_internal/dynamic_settings_modules/custom_rules_module.pyd": "d74b8b8499a94ae0d8f6fa089f0d0117679085e8be9ab8a9b3b0b0267fa5ac9b",
-        "_internal/dynamic_settings_modules/dasha_matrix_module.pyd": "8bba6050a5ee38a272836af15077fbf5b477998371931fda7af368412e31396f",
+        "_internal/dynamic_settings_modules/dasha_matrix_module.pyd": "7d63968bbeeed451062318decfcf9101663f4a41a31fd90a69e893550dca6343",
         "_internal/dynamic_settings_modules/detailed_report_module.pyd": "2ffe341c199fcc98de5681fc267923d05a0c90d77cf0d48d37da2a9685f78ba2",
         "_internal/dynamic_settings_modules/education_module.pyd": "d516772adecb764de2772f2b001a31b4a0412bfecf711bc20a02ed442fe447bb",
         "_internal/dynamic_settings_modules/horary_module.pyd": "9f57a915709f5a973a2294862365a56c55ff20a0ad3961a9c24f6ee6f614e757",
@@ -781,7 +781,7 @@
         "_internal/shiboken6/lib/cmake/Shiboken6/Shiboken6Targets-release.cmake": "b5814b77bb87e599e72a85c5031f85ba26296746d16d6f68c9f3bddbf8cda6fd",
         "_internal/shiboken6/lib/cmake/Shiboken6/Shiboken6Targets.cmake": "21bfad2882ab90667806c82e77c87bb97559937ff71b0d0d479163ee6602af54",
         "_internal/shiboken6/lib/cmake/Shiboken6/ShibokenHelpers.cmake": "bdfe5f3f71792766305d408e4eed2ff3e2369ee1afec79490f2a6e0801f1273f",
-        "_internal/translation/hi.json": "a502417b9596ff35f210bb321691247bcb1ddf0615e2da7d78b0a6816f112f51",
+        "_internal/translation/hi.json": "20ad86d0eeb16a50283b7c440fdfd2f3cb918bf20e55394a9a7a56a32046f8f0",
         "_internal/translation/master_english.json": "0a6975be7adb284e6d2d2e2247af8bf4fb748e0ea453728f1a66db2c1b25e042",
         "_internal/translation/sa.json": "703b15a0e4f4993b9f6c151a810234db0db9a7a9c5521eeb2d45310a734eedbb",
         "_internal/translation/updater_hi.json": "d2c388de902c91dfa34473196ce07cfa7dadc82b93a52202cc56403bfa84bbcb",
@@ -795,5 +795,5 @@
         "_internal/win32/win32print.pyd": "f57d443d761c8eb22f52c8cb19c91e355bf4af7076e120a6ab0303893d17d050",
         "_internal/win32/_win32sysloader.pyd": "6becee5e15c921c2b5457cd6aff39e02b7540426fb3933b90801265ac60ef23b"
     },
-    "signature": "ep8BpckicWfXaKW6bmyYlex0dqcbOMAOBQG2/af827GMcHLcaY62OiFAdX6ezWX3RnL0UXzhtKfVyOYIcyw1Ag=="
+    "signature": "zl+WEVazUrxkkDMT3FK33jp6PQn5W6HftWv6tV4R/PsH9S2AyNYnjfO/MXQziEPifl8uR8B7zPfvzYvp0NFnBA=="
 }
