@@ -1,8 +1,8 @@
 {
-    "version": "1.7.1",
+    "version": "1.7.2",
     "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed updater stalling on updates!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed partial translation!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
-        "AstroBasics.exe": "eb02904a1629ed04ac4e5b83b04e94cb171a62bb47a5e74d14f8b91b3c05073f",
+        "AstroBasics.exe": "81513d7aafb9e83ef4b04aab86ea43b8c184e86403eb6543ec7f1c9a2f1f3b5a",
         "libnovas.dll": "5464e086f937f1e5f49f6e365b57381b02a6bcfde4bc07fc526a24763585468c",
         "refresh_astrobasics.exe": "d8568bc2445a5a1c3b6d30d6ba671d59c0be1ca6e02a6399293f08c66e66883d",
         "_internal/animation.pyd": "4af9edf2d5f5451c73371dc9c9b48f9b19992d856e66728df3cadbd901ea6435",
@@ -22,11 +22,11 @@
         "_internal/api-ms-win-crt-time-l1-1-0.dll": "62c84cda927c88f21e66cd2d5d9b733df2150fd8d307e038b34157dcea7c91b6",
         "_internal/api-ms-win-crt-utility-l1-1-0.dll": "0753a798e211e23c49f574677c2c7caf866685bda6d59ab68ba2d3743ecfd65e",
         "_internal/astro_engine.pyd": "e4993793dfb699291325d70c3fa8ccbdaf5f94db369a54698e0c983e3a3793dd",
-        "_internal/base_library.zip": "3cfd8e743850a5264cc9fb20fed076d704f5c5d464cbe875002705fea99a8521",
+        "_internal/base_library.zip": "c9ffe2bdfa620ca0ab9b11f694b72c2573b6c24edaaa3674a4e20684cb12f6e7",
         "_internal/chart_renderer.pyd": "4ac312758e840a975773f70c684b8710c408574106c56b4eb7b10dba71dad711",
         "_internal/custom_vargas.pyd": "a6c921d46cf7c2d8f390895061b5e9adc133d18cf9e0f340ae482854cca2b20e",
         "_internal/dark_theme.qss": "9bac3a819c1e810be243f03a41743dbdd9004de7caf512d8e726f45fcb6db287",
-        "_internal/discovery_dialog.pyd": "f941ba2a7cf5a5db6abcec7449dca6f45a2eb4dfeee9833fa72ab6621eb147f5",
+        "_internal/discovery_dialog.pyd": "8334899f39cc851f066022ac3fa800e98380fb014aae790a299a3eefcda453c9",
         "_internal/entry.pyd": "8025520a585673b67b0afb2c1bf9896b6d2c9688e933dc0c646d85f886d56e50",
         "_internal/help_content.pyd": "7cf863975d5facd04681259bf632650a551e59b9382f54b621e7da8a2a13ebc5",
         "_internal/kshaurakarma_engine.pyd": "8386ed61ec459ba8914a797c05cef78e39ff5eb691ddd62aeeb2606ba07be395",
@@ -793,13 +793,7 @@
         "_internal/win32/win32gui.pyd": "a3f9d6430652a0104acf77ca5d07417f0610839196be94fa42d55ddef2676b47",
         "_internal/win32/win32pdh.pyd": "cfd8e33ef60f73b77d3b5751dbd1755e337037eb6544dba5e234ec3cba503473",
         "_internal/win32/win32print.pyd": "f57d443d761c8eb22f52c8cb19c91e355bf4af7076e120a6ab0303893d17d050",
-        "_internal/win32/_win32sysloader.pyd": "6becee5e15c921c2b5457cd6aff39e02b7540426fb3933b90801265ac60ef23b",
-        "_internal/_delete_me/Hind-Regular.ttf": "01de158022f53077b52303e46de3b0ab5fb245222a7ffe25a2a57fdd9e969162",
-        "_internal/_delete_me/launch_crash.log": "2f889e811ae040d282d4fb12e9efb5d254e84337a7971c71482450fc34bfa834",
-        "_internal/_delete_me/Mukta-Bold.ttf": "7d22891cd57507b04af95a67ffaf59b7073b3595a27d1cfbbcefb418de820a12",
-        "_internal/_delete_me/Mukta-Regular.ttf": "2958e4af564507df2a856164df6f9978dacb03f999a4f34a0c269dc8a4de9688",
-        "_internal/_delete_me/NotoSansDevanagari-Regular.ttf": "609d7fe0b6b02e5fb4e3961142bb75b6069f60ec19894960c6a159bbedf68636",
-        "_internal/_delete_me/tmp": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        "_internal/win32/_win32sysloader.pyd": "6becee5e15c921c2b5457cd6aff39e02b7540426fb3933b90801265ac60ef23b"
     },
-    "signature": "xUx7h/wZuJL2V1hxDRe+MSLA3H5NIZ2PlqfB263W6yplTa7JOxULgWourVHmR66EXg4ou3TlH3ab4qqjTboRBg=="
+    "signature": "ep8BpckicWfXaKW6bmyYlex0dqcbOMAOBQG2/af827GMcHLcaY62OiFAdX6ezWX3RnL0UXzhtKfVyOYIcyw1Ag=="
 }
