@@ -1,10 +1,11 @@
 {
-    "version": "1.7.3",
-    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed updater stalling on updates!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dark mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dasha Module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed partial translation!</b><br>\n\t\t</p>\n\t</div>",
+    "version": "1.7.4",
+    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed updater stalling on updates!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dark mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dasha Module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed partial translation!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed blocking updates!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
-        "AstroBasics.exe": "4f98565f85a5636994b2089a84e1cdace212ff712f8c8347d7badd061ace9d66",
+        "AstroBasics.exe": "527773bcc089adf16b8c116119ee55f0b86800393c93e76a75c586304e07fb1e",
         "libnovas.dll": "5464e086f937f1e5f49f6e365b57381b02a6bcfde4bc07fc526a24763585468c",
         "refresh_astrobasics.exe": "d8568bc2445a5a1c3b6d30d6ba671d59c0be1ca6e02a6399293f08c66e66883d",
+        "updater_config.json": "a33ac2241b6bc6bbd2fa9937d30681a122130e186c921abfa80d850837e59588",
         "_internal/animation.pyd": "4af9edf2d5f5451c73371dc9c9b48f9b19992d856e66728df3cadbd901ea6435",
         "_internal/api-ms-win-core-synch-l1-2-0.dll": "735bf7fff7309407f4c4802661a85bf0c4bcb0922ddfc1111552d96c39bc84a9",
         "_internal/api-ms-win-crt-conio-l1-1-0.dll": "9a6cf98385fdebea3d7d161bd14423a9fe501447e03ddc76dfd4c044c2d27787",
@@ -22,7 +23,7 @@
         "_internal/api-ms-win-crt-time-l1-1-0.dll": "62c84cda927c88f21e66cd2d5d9b733df2150fd8d307e038b34157dcea7c91b6",
         "_internal/api-ms-win-crt-utility-l1-1-0.dll": "0753a798e211e23c49f574677c2c7caf866685bda6d59ab68ba2d3743ecfd65e",
         "_internal/astro_engine.pyd": "e4993793dfb699291325d70c3fa8ccbdaf5f94db369a54698e0c983e3a3793dd",
-        "_internal/base_library.zip": "81fd257a955ab861e2e7248c78d1bdf817c43698cd5bc1d203f93c0cf19b67cb",
+        "_internal/base_library.zip": "69f22f85fca917b9d0a89fc60ac714060d6561333d217551836ca03dcfce8a7a",
         "_internal/chart_renderer.pyd": "4ac312758e840a975773f70c684b8710c408574106c56b4eb7b10dba71dad711",
         "_internal/custom_vargas.pyd": "a6c921d46cf7c2d8f390895061b5e9adc133d18cf9e0f340ae482854cca2b20e",
         "_internal/dark_theme.qss": "9bac3a819c1e810be243f03a41743dbdd9004de7caf512d8e726f45fcb6db287",
@@ -93,7 +94,7 @@
         "_internal/dynamic_settings_modules/vishmottari_module.pyd": "6e210ce09d54988c6c19ce01c520d59e432cfaa4da5ffed269f95255c419884b",
         "_internal/dynamic_settings_modules/yoga_explorer_plugin.pyd": "cc3764309610a55afad775f3f7584587fa6bcd74cd0eb89383c41bdde3bcea4e",
         "_internal/dynamic_settings_modules/zz_logger_module.pyd": "165c3a90e1f447afdd607c016a7c8fdafd1f1b34764bb27c325e1fa79079c491",
-        "_internal/dynamic_settings_modules/z_updater.pyd": "cbdd33fe879e53abedbff899cb5f85ddf7a0e5778f0befc401e54fb9446c3855",
+        "_internal/dynamic_settings_modules/z_updater.pyd": "ffe255d7c41633df52002f03a11707ee129dfbe9a00e4d6d3f44398a62f065ed",
         "_internal/dynamic_settings_modules/_index_.pyd": "f9f5e6a547122f5a0354627e90f303fc2c4de34499b929e76c3619c3484d4043",
         "_internal/fonts/NotoSansDevanagari-Variable.ttf": "14ec4af41f27482216d1c2229f417ff9b1425e1babb014e57d1d40d03229853e",
         "_internal/helpers/app_lifecycle.pyd": "5cd6aea1a6a163d709f2a8c4c25197edba8775b5c0e5668273eeab1d0ac70a50",
@@ -795,5 +796,5 @@
         "_internal/win32/win32print.pyd": "f57d443d761c8eb22f52c8cb19c91e355bf4af7076e120a6ab0303893d17d050",
         "_internal/win32/_win32sysloader.pyd": "6becee5e15c921c2b5457cd6aff39e02b7540426fb3933b90801265ac60ef23b"
     },
-    "signature": "zl+WEVazUrxkkDMT3FK33jp6PQn5W6HftWv6tV4R/PsH9S2AyNYnjfO/MXQziEPifl8uR8B7zPfvzYvp0NFnBA=="
+    "signature": "xhv36q4Q5TpM+SvTIKA8JXxiAEwLtlknOc63/ZNQtjbv1vo0XoIYqwc1wlC8AXJQNIusidh2R7EBnVbQVakMAA=="
 }
