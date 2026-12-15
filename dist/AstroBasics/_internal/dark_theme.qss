@@ -1,22 +1,16 @@
 /* dark_theme.qss */
-/* ==========================================
-GLOBAL WIDGET STYLES (NEON DARK MODE)
-========================================== */
 QWidget {   
     font-family: "{UI_FONT}";
     font-size: {BASE_FONT}px;
-    color: #E2E8F0; /* Forces a light slate/white color for all general text */
+    color: #E2E8F0; 
     background-color: #0D0914; 
-    font-weight: bold; /* Forces ALL text to be bold in Dark Mode */
+    font-weight: bold; 
 }
 * {
     font-family: "{UI_FONT}";
     selection-background-color: #00FFFF;
     selection-color: #000000;
 }
-/* ==========================================
-MENUBAR & CONTEXT MENUS
-========================================== */
 QMenuBar {
     background-color: #0D0914;
     color: #00FFFF;
@@ -55,15 +49,12 @@ QMenu::separator {
     background: #FF00FF;
     margin: 4px 10px;
 }
-/* ==========================================
-INPUTS, COMBOBOXES, & SPINS
-========================================== */
 QLineEdit, QTableWidget, QTextBrowser {
     background-color: #15101E;
     border: 1px solid #2D2541;
     border-radius: 4px;
     padding: 3px 6px;
-    color: #00FFFF; /* Pure Neon Cyan for active typing */
+    color: #00FFFF; 
 }
 QLineEdit:focus, QTableWidget:focus {
     border: 1px solid #00FFFF;
@@ -75,14 +66,13 @@ QSpinBox, QTimeEdit, QDoubleSpinBox, QComboBox {
     border-radius: 4px;
     padding: 3px 18px 3px 6px;
     min-height: 18px;
-    color: #FF00FF; /* Neon Magenta for values */
+    color: #FF00FF; 
 }
 QSpinBox:hover, QTimeEdit:hover, QDoubleSpinBox:hover, QComboBox:hover {border-color: #FF00FF;}
 QSpinBox:focus, QTimeEdit:focus, QDoubleSpinBox:focus, QComboBox:focus {
     border-color: #00FFFF;
     background-color: #0A1520;
 }
-/* Dropdown View (List inside ComboBox) */
 QComboBox QAbstractItemView {
     border: 1px solid #00FFFF;
     background-color: #15101E;
@@ -91,7 +81,6 @@ QComboBox QAbstractItemView {
     selection-color: #000000;
     outline: none;
 }
-/* CSS Triangle Arrows */
 QComboBox::drop-down { border: none; width: 20px; }
 QComboBox::down-arrow {
     image: none;
@@ -110,7 +99,6 @@ QSpinBox::up-button:hover, QSpinBox::down-button:hover, QTimeEdit::up-button:hov
     background-color: #FF00FF;
     border-radius: 3px;
 }
-/* Up Arrow Triangle */
 QSpinBox::up-arrow, QTimeEdit::up-arrow, QDoubleSpinBox::up-arrow {
     image: none;
     border-left: 4px solid transparent;
@@ -118,7 +106,6 @@ QSpinBox::up-arrow, QTimeEdit::up-arrow, QDoubleSpinBox::up-arrow {
     border-bottom: 4px solid #FF00FF;
     margin-bottom: 1px;
 }
-/* Down Arrow Triangle */
 QSpinBox::down-arrow, QTimeEdit::down-arrow, QDoubleSpinBox::down-arrow {
     image: none;
     border-left: 4px solid transparent;
@@ -130,9 +117,6 @@ QSpinBox::up-button:hover QSpinBox::up-arrow, QSpinBox::down-button:hover QSpinB
     border-bottom-color: #000000; 
     border-top-color: #000000;
 }
-/* ==========================================
-    BUTTONS (NEON HOVER EFFECTS)
-========================================== */
 QPushButton {
     color: #00FFFF;
     border: 1px solid #00FFFF;
@@ -174,9 +158,6 @@ QPushButton#btnAccent:pressed { background-color: #CC00CC; }
 QPushButton#btnCloud { color: #00FFFF; border: 1px solid #00FFFF; background-color: rgba(0, 255, 255, 0.05); }
 QPushButton#btnCloud:hover { background-color: #00FFFF; color: #000000; }
 QPushButton#btnCloud:pressed { background-color: #00CCCC; }
-/* ==========================================
-GROUP BOXES
-========================================== */
 QGroupBox {
     background-color: transparent;
     color: #00FFFF;
@@ -191,9 +172,6 @@ QGroupBox::title {
     padding: 0 5px;
     left: 10px;
 }
-/* ==========================================
-SCROLLBARS
-========================================== */
 QScrollArea { border: none; background-color: transparent; }
 QScrollBar:vertical { border: none; background: transparent; width: 4px; margin: 0px; }
 QScrollBar::handle:vertical { background: #FF00FF; border-radius: 2px; min-height: 20px; }
@@ -203,15 +181,11 @@ QScrollBar:horizontal { border: none; background: transparent; height: 4px; marg
 QScrollBar::handle:horizontal { background: #FF00FF; border-radius: 2px; min-width: 20px; }
 QScrollBar::handle:horizontal:hover { background: #00FFFF; }
 QScrollBar::add-line:horizontal, QScrollBar::sub-line:horizontal { width: 0px; }
-/* ==========================================
-   LIST WIDGETS (UPDATED FOR DYNAMIC COLORS)
-========================================== */
 QListView, QListWidget {
     border: 1px solid #00FFFF;
     border-radius: 4px;
     background: #FFFFFF;
     outline: none;
-    /* Do not set a global base item text color here so programmatic brushes can render */
 }
 QListView::item, QListWidget::item {
     padding: 4px;
@@ -219,20 +193,17 @@ QListView::item, QListWidget::item {
 }
 QListView::item:hover, QListWidget::item:hover {
     background-color: #2D2541;
-    color: #FF00FF; /* Keeps high-visibility neon magenta on hover */
+    color: #FF00FF; 
 }
 QListView::item:selected, QListWidget::item:selected {
     background-color: rgba(0, 255, 255, 0.15);
-    color: #00FFFF; /* Highlight selected items in cyan */
+    color: #00FFFF; 
     border-left: 3px solid #00FFFF;
 }
 QLabel#lblDasha {
     color: #FFFF00; 
     font-size: {SMALL_FONT}px;
 }
-/* ==========================================
-TABS
-========================================== */
 QTabWidget::pane {
     border: 1px solid #00FFFF; 
     background: #0D0914;
@@ -254,9 +225,6 @@ QTabBar::tab:selected {
     color: #000000; 
 }
 QTabBar::tab:hover:!selected {color: #00FFFF;}
-/* ==========================================
-TOOLTIPS
-========================================== */
 QToolTip, QLabel#chartTooltip {
     font-family: "{UI_FONT}";
     font-size: {BASE_FONT}px;
@@ -266,9 +234,6 @@ QToolTip, QLabel#chartTooltip {
     padding: 6px;
     border-radius: 2px;
 }
-/* ==========================================
-PROGRESS BAR
-========================================== */
 QProgressBar {
     background-color: #1E1728;
     border: 1px solid #2D2541;
