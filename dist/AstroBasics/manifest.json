@@ -1,7 +1,7 @@
 {
-    "version": "1.7.58",
-    "timestamp": 1797399222,
-    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed updater stalling on updates!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dark mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dasha Module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed partial translation!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Consistent font settings for default!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enahnced the updater and logger modules!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Android users are strongly recommended to update app to get enhanced six-field security checks!</b><br>\n\t\t</p>\n\t</div>",
+    "version": "1.7.59",
+    "timestamp": 1797400873,
+    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed updater stalling on updates!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dark mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dasha Module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed partial translation!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Consistent font settings for default!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enahnced the updater and logger modules!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Android users are strongly recommended to update app to get enhanced six-field security checks!</b><br>\n\t\t\t<b style=\"color: #ff0000;\">[-]</b> <b>Removed rating module!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
         "AstroBasics.exe": "df80fe36bdf81f1149162c570c5f2a1aa12b95be2005e0d76103ec4d583cff34",
         "libnovas.dll": "5464e086f937f1e5f49f6e365b57381b02a6bcfde4bc07fc526a24763585468c",
@@ -85,7 +85,6 @@
         "_internal/dynamic_settings_modules/muhurta_module.pyd": "249ef5ed119e0b88a3c537b799763e6d58343126982afbc0de244e5a62dc1a11",
         "_internal/dynamic_settings_modules/numerology_module.pyd": "a8059b648e0e4403f082fc64f792748d0bbaa004472951ffe8ca7aae7585529c",
         "_internal/dynamic_settings_modules/pdf_exporter_module.pyd": "b314b927d925e03cf55041b6eaf06c405ba6f841f4385e37c4dfc212bbccec58",
-        "_internal/dynamic_settings_modules/rating_module.pyd": "49b30e07b01fdf793e6ba68ad037c5277d609a3eaea188ece40ff935de97cbf1",
         "_internal/dynamic_settings_modules/research_module.pyd": "2acc06a3919179662e8570077af7ca10c8188579987c9a496e0cb5892eeb5181",
         "_internal/dynamic_settings_modules/shadbal_module.pyd": "f109419f2ac61f2e3608dc4b0c6ffb5934901bf5952368fa5327e710ca9a66f4",
         "_internal/dynamic_settings_modules/strength_module.pyd": "10dbffd61cf0cb7cce47a51da8e734565fe2a70399901c0082bcb32b92ecf15b",
@@ -879,7 +878,6 @@
         "_internal/dynamic_settings_modules/muhurta_module.pyd": 847872,
         "_internal/dynamic_settings_modules/numerology_module.pyd": 550912,
         "_internal/dynamic_settings_modules/pdf_exporter_module.pyd": 856064,
-        "_internal/dynamic_settings_modules/rating_module.pyd": 491008,
         "_internal/dynamic_settings_modules/research_module.pyd": 705024,
         "_internal/dynamic_settings_modules/shadbal_module.pyd": 905728,
         "_internal/dynamic_settings_modules/strength_module.pyd": 780800,
@@ -1590,5 +1588,5 @@
         "_internal/win32/win32print.pyd": 76288,
         "_internal/win32/_win32sysloader.pyd": 15872
     },
-    "signature": "VdbCqE7paiATnp8kyubDqVskpC8qUj5Fh6sD8zLDRW/3KaShTUTpdQYfg3yGgmGrnUTxPpN8FoHP1ueGHfKeAQ=="
+    "signature": "ZmA9QLUGxtglNw3VreZUn3iaRYhO4eBaRd3iuN3mWOPTc2hb+OMlrlynunWvDJbkVbrKS1TElIXAXrz22ImWDw=="
 }
