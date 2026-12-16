@@ -32,3 +32,5 @@ dist/AstroBasics/my_plugins/
 dist/AstroBasics/update_cache/
 dist/AstroBasics/debug.txt
 bak/
+updater_config.json
+license.txt
