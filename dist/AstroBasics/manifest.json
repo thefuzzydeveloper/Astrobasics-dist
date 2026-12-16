@@ -1,7 +1,7 @@
 {
     "version": "1.7.53",
-    "timestamp": 1797395002,
-    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed updater stalling on updates!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dark mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dasha Module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed partial translation!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Consistent font settings for default!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enahnced the updater!</b><br>\n\t\t</p>\n\t</div>",
+    "timestamp": 1797395173,
+    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed updater stalling on updates!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dark mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dasha Module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed partial translation!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Consistent font settings for default!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enahnced the updater!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Android users are strongly recommended to update app to get enhanced six-field security checks!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
         "AstroBasics.exe": "bd384d5e2b6aaceb4b6a3309ffffa62bdd2c1aebd48f5207a3f5870c78f37c34",
         "libnovas.dll": "5464e086f937f1e5f49f6e365b57381b02a6bcfde4bc07fc526a24763585468c",
@@ -1590,5 +1590,5 @@
         "_internal/win32/win32print.pyd": 76288,
         "_internal/win32/_win32sysloader.pyd": 15872
     },
-    "signature": "gs2uXN1EPlm2GNIArndrvEBOdAos5TtBMer2qxl8MZCLQjURslAzPqyA+R76cZAE4eLOCXEY3OP5Ljok3Yv4Bg=="
+    "signature": "guykcHEP8dPKJ89pT7ZxvFlRAhknvn5A79BZpVb2iqa75WiWpCqkVn+EpDrybLMy9LusP9uu3NkIsb2Z1vS8Cg=="
 }

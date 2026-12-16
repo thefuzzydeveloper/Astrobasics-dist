@@ -499,6 +499,7 @@ v1_7_53 = """
 			<b style="color: #059669;">[+]</b> <b>Fixed partial translation!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Consistent font settings for default!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Enahnced the updater!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Android users are strongly recommended to update app to get enhanced six-field security checks!</b><br>
 		</p>
 	</div>
 """
