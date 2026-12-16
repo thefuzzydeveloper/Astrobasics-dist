@@ -484,7 +484,7 @@ v1_7_4 = """
 		</p>
 	</div>
 """
-v1_7_52 = """
+v1_7_53 = """
 	<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;">
 		<h2 style="color: #2563EB; margin-bottom: 5px; margin-top: 0;">Whats changed?</h2>
 		<hr style="background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;">
@@ -498,7 +498,7 @@ v1_7_52 = """
 			<b style="color: #059669;">[+]</b> <b>Fixed Dasha Module!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Fixed partial translation!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Consistent font settings for default!</b><br>
-			<b style="color: #059669;">[+]</b> <b>Fixed blocking updates!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Enahnced the updater!</b><br>
 		</p>
 	</div>
 """
