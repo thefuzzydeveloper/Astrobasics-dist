@@ -1,9 +1,9 @@
 {
-    "version": "1.7.64",
-    "timestamp": 1797513636,
-    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed updater stalling on updates!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dark mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dasha Module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed partial translation!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Consistent font settings for default!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enahnced the updater and logger modules!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enahnced the Plugin Studio!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Android users are strongly recommended to update app to get enhanced six-field security checks!</b><br>\n\t\t\t<b style=\"color: #ff0000;\">[-]</b> <b>Removed rating module!</b><br>\n\t\t</p>\n\t</div>",
+    "version": "1.7.65",
+    "timestamp": 1797518857,
+    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed updater stalling on updates!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dark mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dasha Module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed partial translation!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Research Module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Consistent font settings for default!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enahnced the updater and logger modules!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enahnced the Plugin Studio!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Android users are strongly recommended to update app to get enhanced six-field security checks!</b><br>\n\t\t\t<b style=\"color: #ff0000;\">[-]</b> <b>Removed rating module!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
-        "AstroBasics.exe": "7120213a416c9f76a1c50822650e1e4c689900563b5fe1342de3d7ff75c3a56f",
+        "AstroBasics.exe": "ae8a7e02e66e16f7755a9a2176737789d73bc6f429f9df53fc747a72e89ab133",
         "libnovas.dll": "5464e086f937f1e5f49f6e365b57381b02a6bcfde4bc07fc526a24763585468c",
         "refresh_astrobasics.exe": "d8568bc2445a5a1c3b6d30d6ba671d59c0be1ca6e02a6399293f08c66e66883d",
         "_internal/animation.pyd": "4af9edf2d5f5451c73371dc9c9b48f9b19992d856e66728df3cadbd901ea6435",
@@ -23,7 +23,7 @@
         "_internal/api-ms-win-crt-time-l1-1-0.dll": "62c84cda927c88f21e66cd2d5d9b733df2150fd8d307e038b34157dcea7c91b6",
         "_internal/api-ms-win-crt-utility-l1-1-0.dll": "0753a798e211e23c49f574677c2c7caf866685bda6d59ab68ba2d3743ecfd65e",
         "_internal/astro_engine.pyd": "bfc87c6303e3e60f516bea72f24b65f2836971ac2fca25b176cba484906d4840",
-        "_internal/base_library.zip": "44de1493c72c474d95b43bc7912a33267ef7e1e53d78c7f3ea3caa84ecf79823",
+        "_internal/base_library.zip": "31f534c5dc985c6c53208bbdaf0487695910a35a639dbd7a873af2cd6ccbcd9c",
         "_internal/chart_renderer.pyd": "c92a05d25d31741151d1a4330686e1a02df9e72927293c5e93c6102303c893da",
         "_internal/custom_vargas.pyd": "a6c921d46cf7c2d8f390895061b5e9adc133d18cf9e0f340ae482854cca2b20e",
         "_internal/dark_theme.qss": "9bac3a819c1e810be243f03a41743dbdd9004de7caf512d8e726f45fcb6db287",
@@ -85,7 +85,7 @@
         "_internal/dynamic_settings_modules/muhurta_module.pyd": "249ef5ed119e0b88a3c537b799763e6d58343126982afbc0de244e5a62dc1a11",
         "_internal/dynamic_settings_modules/numerology_module.pyd": "a8059b648e0e4403f082fc64f792748d0bbaa004472951ffe8ca7aae7585529c",
         "_internal/dynamic_settings_modules/pdf_exporter_module.pyd": "dad0119fd18161ab1dd122fef30a3c4637c2a947c8dc9cdb228755c1b55ac7b9",
-        "_internal/dynamic_settings_modules/research_module.pyd": "2acc06a3919179662e8570077af7ca10c8188579987c9a496e0cb5892eeb5181",
+        "_internal/dynamic_settings_modules/research_module.pyd": "0a03d1e9c13a4663fd0bdb280ed8e86e9747a2c127d71a696ed4acbb6ae06a73",
         "_internal/dynamic_settings_modules/shadbal_module.pyd": "f109419f2ac61f2e3608dc4b0c6ffb5934901bf5952368fa5327e710ca9a66f4",
         "_internal/dynamic_settings_modules/strength_module.pyd": "10dbffd61cf0cb7cce47a51da8e734565fe2a70399901c0082bcb32b92ecf15b",
         "_internal/dynamic_settings_modules/sudarshana_chakra.pyd": "9cc450fe30d51bdc81e78fc025bfd4d6205ef7a1716355f569a7a4916b9748dc",
@@ -796,7 +796,7 @@
         "_internal/win32/_win32sysloader.pyd": "6becee5e15c921c2b5457cd6aff39e02b7540426fb3933b90801265ac60ef23b"
     },
     "file_sizes": {
-        "AstroBasics.exe": 8295136,
+        "AstroBasics.exe": 8295139,
         "libnovas.dll": 331776,
         "refresh_astrobasics.exe": 16706962,
         "_internal/animation.pyd": 689664,
@@ -878,7 +878,7 @@
         "_internal/dynamic_settings_modules/muhurta_module.pyd": 847872,
         "_internal/dynamic_settings_modules/numerology_module.pyd": 550912,
         "_internal/dynamic_settings_modules/pdf_exporter_module.pyd": 858112,
-        "_internal/dynamic_settings_modules/research_module.pyd": 705024,
+        "_internal/dynamic_settings_modules/research_module.pyd": 710144,
         "_internal/dynamic_settings_modules/shadbal_module.pyd": 905728,
         "_internal/dynamic_settings_modules/strength_module.pyd": 780800,
         "_internal/dynamic_settings_modules/sudarshana_chakra.pyd": 1109504,
@@ -1588,5 +1588,5 @@
         "_internal/win32/win32print.pyd": 76288,
         "_internal/win32/_win32sysloader.pyd": 15872
     },
-    "signature": "utCxG+4vSzFH/uvVVLz3Yj3gVPY/F1PXtrBEWfJNwTh48f9vwgEBHUCytz4GVpRzZledHLEFLPowyNAWCAQeAw=="
+    "signature": "DZdYNaRr93NvZd0H+semklIfv+XX59TtaEOgi+HB2yvFxsQch9F9z206tTNCS7KqXZzaq0TgnSIAe589yDrzAQ=="
 }
