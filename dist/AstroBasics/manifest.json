@@ -1,9 +1,9 @@
 {
-    "version": "1.7.71",
-    "timestamp": 1797610912,
-    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enhanced colors of outlines!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enhanced overall performance of app!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enhanced lockpick search!</b><br>\n\t\t\t<b style=\"color: #ff0000;\">[-]</b> <b>Removed disturbing particles and animations!</b><br>\n\t\t\t<b style=\"color: #ff0000;\">[-]</b> <b>Removed over-emphasis of outlines!</b><br>\n\t\t</p>\n\t</div>",
+    "version": "1.7.72",
+    "timestamp": 1797613775,
+    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enhanced colors of outlines!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enhanced overall performance of app!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enhanced lockpick search!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enhanced PDF export!</b><br>\n\t\t\t<b style=\"color: #ff0000;\">[-]</b> <b>Removed disturbing particles and animations!</b><br>\n\t\t\t<b style=\"color: #ff0000;\">[-]</b> <b>Removed over-emphasis of outlines!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
-        "AstroBasics.exe": "afa95cd77a2a144f0483507a88b2bc83fc82d26e559e082c31dceb9e4de49cb7",
+        "AstroBasics.exe": "2e8f0521be12931badacdd13256b03f1f9f51a7b30e11ccacf6715e9c5a24a08",
         "libnovas.dll": "5464e086f937f1e5f49f6e365b57381b02a6bcfde4bc07fc526a24763585468c",
         "refresh_astrobasics.exe": "d8568bc2445a5a1c3b6d30d6ba671d59c0be1ca6e02a6399293f08c66e66883d",
         "_internal/animation.pyd": "4af9edf2d5f5451c73371dc9c9b48f9b19992d856e66728df3cadbd901ea6435",
@@ -23,8 +23,8 @@
         "_internal/api-ms-win-crt-time-l1-1-0.dll": "62c84cda927c88f21e66cd2d5d9b733df2150fd8d307e038b34157dcea7c91b6",
         "_internal/api-ms-win-crt-utility-l1-1-0.dll": "0753a798e211e23c49f574677c2c7caf866685bda6d59ab68ba2d3743ecfd65e",
         "_internal/astro_engine.pyd": "bfc87c6303e3e60f516bea72f24b65f2836971ac2fca25b176cba484906d4840",
-        "_internal/base_library.zip": "07eb86b2fc3baec81f7d656df3b6bb0cd863d9fe705e5cff0df64ad2fe9bbb08",
-        "_internal/chart_renderer.pyd": "539488438d59f50ece933de133cc7e8c509ad05cbadebcba2455a576d42cb326",
+        "_internal/base_library.zip": "a320de9398b0163062e69b4845e995698b446926ddbd743247fdc1ea4701d0a6",
+        "_internal/chart_renderer.pyd": "3a6b5241529ae1e6e22f6c21a949a201eb289ec7d65c5ef8f3478cacf6a15bf7",
         "_internal/custom_vargas.pyd": "a6c921d46cf7c2d8f390895061b5e9adc133d18cf9e0f340ae482854cca2b20e",
         "_internal/dark_theme.qss": "9bac3a819c1e810be243f03a41743dbdd9004de7caf512d8e726f45fcb6db287",
         "_internal/discovery_dialog.pyd": "41d5d4504fd09de1e6ea6b8e9fdada91edac2aca089ccce5f362f3876745f041",
@@ -80,11 +80,11 @@
         "_internal/dynamic_settings_modules/education_module.pyd": "d516772adecb764de2772f2b001a31b4a0412bfecf711bc20a02ed442fe447bb",
         "_internal/dynamic_settings_modules/horary_module.pyd": "9f57a915709f5a973a2294862365a56c55ff20a0ad3961a9c24f6ee6f614e757",
         "_internal/dynamic_settings_modules/KP_system.pyd": "038c5985804b9aa553aa5b61c976c2ec856da38b4965c74a645b8d7bb9f9bb8f",
-        "_internal/dynamic_settings_modules/kundali_milan.pyd": "53e8f42dcd4844ea47045c7bfba6c90b34320349a2514b56e3201f14a5a8d2b4",
+        "_internal/dynamic_settings_modules/kundali_milan.pyd": "2322d70be36ebd3ef13b20bd07e12df1676e65ef04ab1f22497062ee678f4e78",
         "_internal/dynamic_settings_modules/medical_astrology_module.pyd": "449f59a0258f878eabe25608d821f71270dd01c04eb31223709d941107f06e6b",
         "_internal/dynamic_settings_modules/muhurta_module.pyd": "249ef5ed119e0b88a3c537b799763e6d58343126982afbc0de244e5a62dc1a11",
         "_internal/dynamic_settings_modules/numerology_module.pyd": "a8059b648e0e4403f082fc64f792748d0bbaa004472951ffe8ca7aae7585529c",
-        "_internal/dynamic_settings_modules/pdf_exporter_module.pyd": "dad0119fd18161ab1dd122fef30a3c4637c2a947c8dc9cdb228755c1b55ac7b9",
+        "_internal/dynamic_settings_modules/pdf_exporter_module.pyd": "2614b909cda8e227aa4f4354c9df30af98eeebd52c71bc811860fde07292aa4d",
         "_internal/dynamic_settings_modules/research_module.pyd": "0a03d1e9c13a4663fd0bdb280ed8e86e9747a2c127d71a696ed4acbb6ae06a73",
         "_internal/dynamic_settings_modules/shadbal_module.pyd": "3967581e04808f2e4a41bc7d8cf4f5c4812fbb7dfa59e7e126188df2134af220",
         "_internal/dynamic_settings_modules/strength_module.pyd": "10dbffd61cf0cb7cce47a51da8e734565fe2a70399901c0082bcb32b92ecf15b",
@@ -796,7 +796,7 @@
         "_internal/win32/_win32sysloader.pyd": "6becee5e15c921c2b5457cd6aff39e02b7540426fb3933b90801265ac60ef23b"
     },
     "file_sizes": {
-        "AstroBasics.exe": 8295142,
+        "AstroBasics.exe": 8295147,
         "libnovas.dll": 331776,
         "refresh_astrobasics.exe": 16706962,
         "_internal/animation.pyd": 689664,
@@ -817,7 +817,7 @@
         "_internal/api-ms-win-crt-utility-l1-1-0.dll": 14216,
         "_internal/astro_engine.pyd": 1848832,
         "_internal/base_library.zip": 1396401,
-        "_internal/chart_renderer.pyd": 2845184,
+        "_internal/chart_renderer.pyd": 2845696,
         "_internal/custom_vargas.pyd": 485376,
         "_internal/dark_theme.qss": 8775,
         "_internal/discovery_dialog.pyd": 512512,
@@ -873,11 +873,11 @@
         "_internal/dynamic_settings_modules/education_module.pyd": 748032,
         "_internal/dynamic_settings_modules/horary_module.pyd": 539648,
         "_internal/dynamic_settings_modules/KP_system.pyd": 1224704,
-        "_internal/dynamic_settings_modules/kundali_milan.pyd": 1338880,
+        "_internal/dynamic_settings_modules/kundali_milan.pyd": 1417728,
         "_internal/dynamic_settings_modules/medical_astrology_module.pyd": 1527808,
         "_internal/dynamic_settings_modules/muhurta_module.pyd": 847872,
         "_internal/dynamic_settings_modules/numerology_module.pyd": 550912,
-        "_internal/dynamic_settings_modules/pdf_exporter_module.pyd": 858112,
+        "_internal/dynamic_settings_modules/pdf_exporter_module.pyd": 928768,
         "_internal/dynamic_settings_modules/research_module.pyd": 710144,
         "_internal/dynamic_settings_modules/shadbal_module.pyd": 905728,
         "_internal/dynamic_settings_modules/strength_module.pyd": 780800,
@@ -1588,5 +1588,5 @@
         "_internal/win32/win32print.pyd": 76288,
         "_internal/win32/_win32sysloader.pyd": 15872
     },
-    "signature": "cs/t696iAcRSWWkXGZMQJZ7xCFIZchQ8W1y6Rnehbfo3WSbbJp2eW6TpBSe4C3Uc5pTC3t1QydCkYULRVANKDA=="
+    "signature": "mqnS4OVKkjK/TFg64G1+Du/kDUZzrKC+sd0OQfzcu4aSvlKOKMqMerbAy9T93ux8lbMxbNjxjBP0p3eRXP9qCA=="
 }
