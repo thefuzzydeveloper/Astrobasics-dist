@@ -506,7 +506,7 @@ v1_7_67 = """
 		</p>
 	</div>
 """
-v1_7_7 = """
+v1_7_70 = """
 	<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;">
 		<h2 style="color: #2563EB; margin-bottom: 5px; margin-top: 0;">Whats changed?</h2>
 		<hr style="background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;">

@@ -1,6 +1,6 @@
 {
-    "version": "1.7.7",
-    "timestamp": 1797591646,
+    "version": "1.7.70",
+    "timestamp": 1797591820,
     "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enhanced colors of outlines!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enhanced overall performance of app!</b><br>\n\t\t\t<b style=\"color: #ff0000;\">[-]</b> <b>Removed disturbing particles and animations!</b><br>\n\t\t\t<b style=\"color: #ff0000;\">[-]</b> <b>Removed over-emphasis of outlines!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
         "AstroBasics.exe": "846de362a8a80cf85817aa17c9c8d28258ac0dca41695ca0b104e5cfd8247664",
@@ -1588,5 +1588,5 @@
         "_internal/win32/win32print.pyd": 76288,
         "_internal/win32/_win32sysloader.pyd": 15872
     },
-    "signature": "rqVpv/U3nn5qYlu3RCGkfubBBB8fXe3ErRtkDix/2ibNPAr0/z1+SHHd49euJOqgkee03UNAPHPVTZmswBLVBg=="
+    "signature": "NL9ahtgobFCsZEirsOWez/x8CXVHTs4enOiCXZX56jIAAfmb5ptkvd/vKK5tbjK1vrqB9LgtBDe0B/JjJ5lACQ=="
 }
