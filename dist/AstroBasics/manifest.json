@@ -1,9 +1,9 @@
 {
-    "version": "1.7.66",
-    "timestamp": 1797569981,
+    "version": "1.7.67",
+    "timestamp": 1797571987,
     "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added discovery mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font rendering of devanagari script!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Font optimization and upater bugs!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Recommended to increase ui font to 15-16 in font settings!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed updater stalling on updates!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dark mode!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Dasha Module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed partial translation!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed Research Module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Consistent font settings for default!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enahnced the updater and logger modules!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Enahnced the Plugin Studio!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Android users are strongly recommended to update app to get enhanced six-field security checks!</b><br>\n\t\t\t<b style=\"color: #ff0000;\">[-]</b> <b>Removed rating module!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
-        "AstroBasics.exe": "ffa5d90adce38268abaacfaee043d70c1f5e733e55f4d83b1b275d4ba0130207",
+        "AstroBasics.exe": "595670bc9f0c9962ff4e0dc156bc46bffdc937b107c604b7fa97da9b70334f58",
         "libnovas.dll": "5464e086f937f1e5f49f6e365b57381b02a6bcfde4bc07fc526a24763585468c",
         "refresh_astrobasics.exe": "d8568bc2445a5a1c3b6d30d6ba671d59c0be1ca6e02a6399293f08c66e66883d",
         "_internal/animation.pyd": "4af9edf2d5f5451c73371dc9c9b48f9b19992d856e66728df3cadbd901ea6435",
@@ -23,7 +23,7 @@
         "_internal/api-ms-win-crt-time-l1-1-0.dll": "62c84cda927c88f21e66cd2d5d9b733df2150fd8d307e038b34157dcea7c91b6",
         "_internal/api-ms-win-crt-utility-l1-1-0.dll": "0753a798e211e23c49f574677c2c7caf866685bda6d59ab68ba2d3743ecfd65e",
         "_internal/astro_engine.pyd": "bfc87c6303e3e60f516bea72f24b65f2836971ac2fca25b176cba484906d4840",
-        "_internal/base_library.zip": "7bef00de7c7e8e433241a84b35dd01c4982f0debd346c1e829ecb5d3b678b77a",
+        "_internal/base_library.zip": "79e9d62a34894cd035e8c84b2e998eb616f08250a8b632dca074c5b3a3b99fcb",
         "_internal/chart_renderer.pyd": "869ce5e35cf6b9861e2227d43e2b3246344c074d07cdf8444f4e77c118a4ddce",
         "_internal/custom_vargas.pyd": "a6c921d46cf7c2d8f390895061b5e9adc133d18cf9e0f340ae482854cca2b20e",
         "_internal/dark_theme.qss": "9bac3a819c1e810be243f03a41743dbdd9004de7caf512d8e726f45fcb6db287",
@@ -75,7 +75,7 @@
         "_internal/dynamic_settings_modules/chart_rectification_module.pyd": "faa5d146cfc4825be9a44544341c0e0c6e89fd649b47961463adc2c0b0c53802",
         "_internal/dynamic_settings_modules/composite_strength_module.pyd": "0281cfe1993eebd295725e2b109d151534644ae110dc66ec2ee44adfc3f7ced9",
         "_internal/dynamic_settings_modules/custom_rules_module.pyd": "d74b8b8499a94ae0d8f6fa089f0d0117679085e8be9ab8a9b3b0b0267fa5ac9b",
-        "_internal/dynamic_settings_modules/dasha_matrix_module.pyd": "7d63968bbeeed451062318decfcf9101663f4a41a31fd90a69e893550dca6343",
+        "_internal/dynamic_settings_modules/dasha_matrix_module.pyd": "bcc31010e50b7380bace648c971966e9d24347ac3270c8209219572cde29b463",
         "_internal/dynamic_settings_modules/detailed_report_module.pyd": "2ffe341c199fcc98de5681fc267923d05a0c90d77cf0d48d37da2a9685f78ba2",
         "_internal/dynamic_settings_modules/education_module.pyd": "d516772adecb764de2772f2b001a31b4a0412bfecf711bc20a02ed442fe447bb",
         "_internal/dynamic_settings_modules/horary_module.pyd": "9f57a915709f5a973a2294862365a56c55ff20a0ad3961a9c24f6ee6f614e757",
@@ -86,7 +86,7 @@
         "_internal/dynamic_settings_modules/numerology_module.pyd": "a8059b648e0e4403f082fc64f792748d0bbaa004472951ffe8ca7aae7585529c",
         "_internal/dynamic_settings_modules/pdf_exporter_module.pyd": "dad0119fd18161ab1dd122fef30a3c4637c2a947c8dc9cdb228755c1b55ac7b9",
         "_internal/dynamic_settings_modules/research_module.pyd": "0a03d1e9c13a4663fd0bdb280ed8e86e9747a2c127d71a696ed4acbb6ae06a73",
-        "_internal/dynamic_settings_modules/shadbal_module.pyd": "f109419f2ac61f2e3608dc4b0c6ffb5934901bf5952368fa5327e710ca9a66f4",
+        "_internal/dynamic_settings_modules/shadbal_module.pyd": "3967581e04808f2e4a41bc7d8cf4f5c4812fbb7dfa59e7e126188df2134af220",
         "_internal/dynamic_settings_modules/strength_module.pyd": "10dbffd61cf0cb7cce47a51da8e734565fe2a70399901c0082bcb32b92ecf15b",
         "_internal/dynamic_settings_modules/sudarshana_chakra.pyd": "9cc450fe30d51bdc81e78fc025bfd4d6205ef7a1716355f569a7a4916b9748dc",
         "_internal/dynamic_settings_modules/transit_module.pyd": "8f103ddbc46e24f1c286789216f6d6475ce48a494c13550ac713cb3aab9e66e7",
@@ -110,7 +110,7 @@
         "_internal/keyring/backend_complete.bash": "955b8f083f152c3181634dbf70b1eda1dec46f33b56fa88a80288b8e44e58a3b",
         "_internal/keyring/backend_complete.zsh": "77c6db88887155cef684d09dda3412279740ec221c9f189659964c0525b0e532",
         "_internal/managers/chart_io_geo_manager.pyd": "29cbadddc917479996a5837d7f9db91dce8b7a03264ba5ae2292bc8c8b7d0102",
-        "_internal/managers/layout_theme_manager.pyd": "a8a665f0aee7e9f06daa3575cfe0248043b233fb9197bf5ae7009d9d1377e5a2",
+        "_internal/managers/layout_theme_manager.pyd": "df076b4742af0cbc9859156ac29da42a382a9aaa357c03030ebdc55e4a8da460",
         "_internal/managers/localization_manager.pyd": "785a041094fa7b7120d09ff9c1b791d98b092947e3fecbaf81537772eb7b5c13",
         "_internal/managers/plugin_manager.pyd": "c35cf3deae4a3a2d749529ab081221305664d152e3b9e734955967417e6c96d3",
         "_internal/managers/settings_manager.pyd": "571d0e0cc1fb001fd84a44d376f0f7adcfe8e14e1e031e7dfc4ee7a60ae47680",
@@ -796,7 +796,7 @@
         "_internal/win32/_win32sysloader.pyd": "6becee5e15c921c2b5457cd6aff39e02b7540426fb3933b90801265ac60ef23b"
     },
     "file_sizes": {
-        "AstroBasics.exe": 8295140,
+        "AstroBasics.exe": 8295146,
         "libnovas.dll": 331776,
         "refresh_astrobasics.exe": 16706962,
         "_internal/animation.pyd": 689664,
@@ -868,7 +868,7 @@
         "_internal/dynamic_settings_modules/chart_rectification_module.pyd": 697344,
         "_internal/dynamic_settings_modules/composite_strength_module.pyd": 848896,
         "_internal/dynamic_settings_modules/custom_rules_module.pyd": 1431552,
-        "_internal/dynamic_settings_modules/dasha_matrix_module.pyd": 911872,
+        "_internal/dynamic_settings_modules/dasha_matrix_module.pyd": 922112,
         "_internal/dynamic_settings_modules/detailed_report_module.pyd": 929792,
         "_internal/dynamic_settings_modules/education_module.pyd": 748032,
         "_internal/dynamic_settings_modules/horary_module.pyd": 539648,
@@ -1588,5 +1588,5 @@
         "_internal/win32/win32print.pyd": 76288,
         "_internal/win32/_win32sysloader.pyd": 15872
     },
-    "signature": "gPOWQ7H+vTGVn1YVHe756jcMCgZMOQ/31jENql7n1aj05cZBG2ZsIyRQbIjmeUF3bam4P6Mwuu9tg3ZSqe8TDg=="
+    "signature": "70ucAQjRKEGwIAsiI1BsS2Pt36dBp68EuWQr8YADBQ9h96dbvuXpsDfhHLnq45gJ0Gfn7JmBsdSsa6GhSiE4CA=="
 }
