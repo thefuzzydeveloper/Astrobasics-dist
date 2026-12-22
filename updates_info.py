@@ -506,7 +506,7 @@ v1_7_67 = """
 		</p>
 	</div>
 """
-v1_7_85 = """
+v1_7_86 = """
 	<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;">
 		<h2 style="color: #2563EB; margin-bottom: 5px; margin-top: 0;">Whats changed?</h2>
 		<hr style="background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;">
@@ -521,6 +521,7 @@ v1_7_85 = """
 			<b style="color: #059669;">[+]</b> <b>Enhanced the file management, now you can write plugins to evaluate one rule for all saved charts at once without opening one by one!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Fixed de-download Bug!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Added interpretation module!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Fixed HDD ANR issues!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Added House details in yoga explorer plugin!</b><br>
 			<b style="color: #ff0000;">[-]</b> <b>Removed disturbing particles and animations!</b><br>
 			<b style="color: #ff0000;">[-]</b> <b>Removed over-emphasis of outlines!</b><br>
