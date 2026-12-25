@@ -1,6 +1,6 @@
 {
     "version": "1.7.90",
-    "timestamp": 1798208350,
+    "timestamp": 1798208388,
     "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Improved Interpretation module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added Vimsopka bala (in detailed report)!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
         "AstroBasics.exe": "6b5b4fedb45b8ded686a272d3ed613dc563425bbe3d41dafc3f9fc97650f00b5",
@@ -79,7 +79,6 @@
         "_internal/dynamic_settings_modules/fr": "01de1d93e43e0d99007abce85463a597c746e90fca5801efbf8269d29a6ab0ea",
         "_internal/dynamic_settings_modules/horary_module.pyd": "7cc49cf5ac5bcbf6c6b06f3a6c9b2184b58a7e8dfcb63d685ef163f9808a65f1",
         "_internal/dynamic_settings_modules/interpretation_module.pyd": "c97d312f268310209cb596716c1af66a4fb54fffe8bc0257a91ef662e5b40bb2",
-        "_internal/dynamic_settings_modules/jayurdaya_module.pyd": "b10ccdba6c88abc264834847bb0a8601410b05d191bc47917fd9b3b50c78873a",
         "_internal/dynamic_settings_modules/KP_system.pyd": "627c867e538e0e1825fdee04e11a06d8bf3f90fa7672694045ccf39e3019ae45",
         "_internal/dynamic_settings_modules/kundali_milan.pyd": "21a45c01f6bac933166331d98aaa8aeaa8fa3a7f11e345f227484991041c7b9e",
         "_internal/dynamic_settings_modules/medical_astrology_module.pyd": "fc7fc646d8aeaa2294071f49a385eadc0bcef8689dffa99b9e4c520711c14baa",
@@ -865,7 +864,6 @@
         "_internal/dynamic_settings_modules/fr": 23653,
         "_internal/dynamic_settings_modules/horary_module.pyd": 539648,
         "_internal/dynamic_settings_modules/interpretation_module.pyd": 3202048,
-        "_internal/dynamic_settings_modules/jayurdaya_module.pyd": 1561088,
         "_internal/dynamic_settings_modules/KP_system.pyd": 1225728,
         "_internal/dynamic_settings_modules/kundali_milan.pyd": 1414144,
         "_internal/dynamic_settings_modules/medical_astrology_module.pyd": 1526272,
@@ -1574,5 +1572,5 @@
         "_internal/win32/win32print.pyd": 76288,
         "_internal/win32/_win32sysloader.pyd": 15872
     },
-    "signature": "Zd6PqNQIrpyepOeQ9IFzHaC0h8kjhW6UoRqDNJ69vKG/XdGRmxiPZupMv7tRUuXFHZDG8W8PBdVPKstYDuiaBQ=="
+    "signature": "58RIzcGWwZ6BRqm8FEosPnm1m5yU9UUf5pU+IdMxceZawXmuk00/fX+RZjhxRDAjeYcia2qSs7PBtR0eWK4CCg=="
 }
