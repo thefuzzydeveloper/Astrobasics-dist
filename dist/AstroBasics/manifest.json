@@ -1,9 +1,9 @@
 {
-    "version": "1.7.89",
-    "timestamp": 1798124729,
-    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Improved Interpretation module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Implemented translations in interpretation module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added Vimsopka bala (in detailed report)!</b><br>\n\t\t</p>\n\t</div>",
+    "version": "1.7.90",
+    "timestamp": 1798208350,
+    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Improved Interpretation module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added Vimsopka bala (in detailed report)!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
-        "AstroBasics.exe": "bd28d784122d70fa99058a0fac65459ebbfdd57fa39978750f7de3dc5f923747",
+        "AstroBasics.exe": "6b5b4fedb45b8ded686a272d3ed613dc563425bbe3d41dafc3f9fc97650f00b5",
         "libnovas.dll": "465821b2d3ab5528f76997f58237c602db235900e8ecce7de5c8cf44744ba4c4",
         "refresh_astrobasics.exe": "d8568bc2445a5a1c3b6d30d6ba671d59c0be1ca6e02a6399293f08c66e66883d",
         "_internal/animation.pyd": "4af9edf2d5f5451c73371dc9c9b48f9b19992d856e66728df3cadbd901ea6435",
@@ -23,7 +23,7 @@
         "_internal/api-ms-win-crt-time-l1-1-0.dll": "62c84cda927c88f21e66cd2d5d9b733df2150fd8d307e038b34157dcea7c91b6",
         "_internal/api-ms-win-crt-utility-l1-1-0.dll": "0753a798e211e23c49f574677c2c7caf866685bda6d59ab68ba2d3743ecfd65e",
         "_internal/astro_engine.pyd": "bd22f2bc984e855c41e730b1b60c5dc559ba0df5eb06d231c48a81cf738fb7d4",
-        "_internal/base_library.zip": "4e2f4442e57da8ad460883af5d44627f434a23ebb8a4767f01d243707051c11c",
+        "_internal/base_library.zip": "3724bce709e686a2d8ea77a8f96ebd8c78505cebf456b67af8ee0ef7c8b15d4b",
         "_internal/chart_renderer.pyd": "c12b6ecaf77f0300484dab5e8759569fe3cdb1a771aeebf026e99659f5f0b155",
         "_internal/custom_vargas.pyd": "5bcc7cdcfb7d0f42d217f5bd11e74941b9f16cb7c59a71e1dcb2045ea4806ebc",
         "_internal/dark_theme.qss": "9bac3a819c1e810be243f03a41743dbdd9004de7caf512d8e726f45fcb6db287",
@@ -76,8 +76,10 @@
         "_internal/dynamic_settings_modules/dasha_matrix_module.pyd": "5f2029d54647ac1e927fcfa53a7cf41cbbe542aad15f2819fb6a6539f2bad6a7",
         "_internal/dynamic_settings_modules/detailed_report_module.pyd": "7b7e8a08788252c741f38fc0884d4c05730a5a12dc7b3bd9bf85faadbb06a917",
         "_internal/dynamic_settings_modules/education_module.pyd": "4b65cf9dc4b0c7350dc440e3ef0496f00c788f9cb171a8c0016abc394e646c5a",
+        "_internal/dynamic_settings_modules/fr": "01de1d93e43e0d99007abce85463a597c746e90fca5801efbf8269d29a6ab0ea",
         "_internal/dynamic_settings_modules/horary_module.pyd": "7cc49cf5ac5bcbf6c6b06f3a6c9b2184b58a7e8dfcb63d685ef163f9808a65f1",
-        "_internal/dynamic_settings_modules/interpretation_module.pyd": "baa2d7ace74dba2e3ac0e4163ad715d346c67031ea911c47a0ed3cf3c7310bd4",
+        "_internal/dynamic_settings_modules/interpretation_module.pyd": "c97d312f268310209cb596716c1af66a4fb54fffe8bc0257a91ef662e5b40bb2",
+        "_internal/dynamic_settings_modules/jayurdaya_module.pyd": "b10ccdba6c88abc264834847bb0a8601410b05d191bc47917fd9b3b50c78873a",
         "_internal/dynamic_settings_modules/KP_system.pyd": "627c867e538e0e1825fdee04e11a06d8bf3f90fa7672694045ccf39e3019ae45",
         "_internal/dynamic_settings_modules/kundali_milan.pyd": "21a45c01f6bac933166331d98aaa8aeaa8fa3a7f11e345f227484991041c7b9e",
         "_internal/dynamic_settings_modules/medical_astrology_module.pyd": "fc7fc646d8aeaa2294071f49a385eadc0bcef8689dffa99b9e4c520711c14baa",
@@ -787,7 +789,7 @@
         "_internal/win32/_win32sysloader.pyd": "6becee5e15c921c2b5457cd6aff39e02b7540426fb3933b90801265ac60ef23b"
     },
     "file_sizes": {
-        "AstroBasics.exe": 7626053,
+        "AstroBasics.exe": 7626049,
         "libnovas.dll": 171520,
         "refresh_astrobasics.exe": 16706962,
         "_internal/animation.pyd": 689664,
@@ -860,8 +862,10 @@
         "_internal/dynamic_settings_modules/dasha_matrix_module.pyd": 924672,
         "_internal/dynamic_settings_modules/detailed_report_module.pyd": 999936,
         "_internal/dynamic_settings_modules/education_module.pyd": 748544,
+        "_internal/dynamic_settings_modules/fr": 23653,
         "_internal/dynamic_settings_modules/horary_module.pyd": 539648,
-        "_internal/dynamic_settings_modules/interpretation_module.pyd": 2846720,
+        "_internal/dynamic_settings_modules/interpretation_module.pyd": 3202048,
+        "_internal/dynamic_settings_modules/jayurdaya_module.pyd": 1561088,
         "_internal/dynamic_settings_modules/KP_system.pyd": 1225728,
         "_internal/dynamic_settings_modules/kundali_milan.pyd": 1414144,
         "_internal/dynamic_settings_modules/medical_astrology_module.pyd": 1526272,
@@ -1570,5 +1574,5 @@
         "_internal/win32/win32print.pyd": 76288,
         "_internal/win32/_win32sysloader.pyd": 15872
     },
-    "signature": "OZrqAAiwIAkliwYQiKaYgjwrWQ03ei714UCortRcn/hxJ4uifXdIqKr7lB7xleIsuPxKZ4GX0fFCycu3g9BmAA=="
+    "signature": "Zd6PqNQIrpyepOeQ9IFzHaC0h8kjhW6UoRqDNJ69vKG/XdGRmxiPZupMv7tRUuXFHZDG8W8PBdVPKstYDuiaBQ=="
 }
