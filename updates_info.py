@@ -530,13 +530,15 @@ v1_7_87 = """
 		</p>
 	</div>
 """
-v1_7_91 = """
+v1_7_92 = """
 	<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;">
 		<h2 style="color: #2563EB; margin-bottom: 5px; margin-top: 0;">Whats changed?</h2>
 		<hr style="background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;">
 		<p style="margin-bottom: 14px;">
 			<b style="color: #059669;">[+]</b> <b>Improved Interpretation module!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Added Vimsopka bala (in detailed report)!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Fixed scrolling!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Fixed file management (now modified charts are clearly shown with a dot)!</b><br>
 		</p>
 	</div>
 """
