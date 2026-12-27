@@ -1,9 +1,9 @@
 {
-    "version": "1.7.93",
-    "timestamp": 1798381028,
+    "version": "1.7.94",
+    "timestamp": 1798382247,
     "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Improved Interpretation module!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added Vimsopka bala (in detailed report)!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed scrolling!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed file management (now modified charts are clearly shown with a dot)!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Fixed file open dialogue (now it remembers folder and sort prefernces)!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
-        "AstroBasics.exe": "4cebb7377ff5ff2ccf6a73c8c95314c4d50527fa19066bde1bca540e5716b968",
+        "AstroBasics.exe": "edbd5b515c10c2e630f751d686be52c131d67f4e2f10a2d8d4ffe6615158dac9",
         "libnovas.dll": "465821b2d3ab5528f76997f58237c602db235900e8ecce7de5c8cf44744ba4c4",
         "refresh_astrobasics.exe": "d8568bc2445a5a1c3b6d30d6ba671d59c0be1ca6e02a6399293f08c66e66883d",
         "_internal/animation.pyd": "b2d42cd5eeb5eb97e88191f566e992b7d3084efd9663a41fab415ca4c720b340",
@@ -23,12 +23,12 @@
         "_internal/api-ms-win-crt-time-l1-1-0.dll": "62c84cda927c88f21e66cd2d5d9b733df2150fd8d307e038b34157dcea7c91b6",
         "_internal/api-ms-win-crt-utility-l1-1-0.dll": "0753a798e211e23c49f574677c2c7caf866685bda6d59ab68ba2d3743ecfd65e",
         "_internal/astro_engine.pyd": "52a8bf9a1e4bce184741277f7aaacf93d415aaa927747352a569ee99d03e66c2",
-        "_internal/base_library.zip": "a30ccac3bf3f41bfa729c62a80f26b434b13e05700402a2d86d45f1e1e4dc330",
+        "_internal/base_library.zip": "bcfb87f22f7ad7c9fbf35535f81c86cc94f7f2371821954c2c5b1e1be7cef479",
         "_internal/chart_renderer.pyd": "c89ba20ecaa662be75e61f4f87a3e80f26b62e184ba8c9cb93d6df10b67a654b",
         "_internal/custom_vargas.pyd": "5bcc7cdcfb7d0f42d217f5bd11e74941b9f16cb7c59a71e1dcb2045ea4806ebc",
         "_internal/dark_theme.qss": "9bac3a819c1e810be243f03a41743dbdd9004de7caf512d8e726f45fcb6db287",
         "_internal/discovery_dialog.pyd": "813928947dec13a03f9e36297733d4598b00808af459239f047f52b854b78d45",
-        "_internal/entry.pyd": "2c6717829bfc7c7a04129e9ce918be5ed59e34f917922c10a5ef1b9afa0b0e6d",
+        "_internal/entry.pyd": "e3a9af8f14b63095bdf36c5731ef322a8b8950c4a4789a8706d55d96384bf274",
         "_internal/help_content.pyd": "0aead56e2d59642bb6f1d361b0ac526c4a9f44614feef438353ec7254b778079",
         "_internal/kshaurakarma_engine.pyd": "25b74ea9f7c634f29bc9eaa9a1049cc11df14a8a2f9cde74fd78fa26bb05b30a",
         "_internal/libcrypto-3.dll": "2e9c9fc7863e9eeb8bc5a75b6e149425fe89e55bd6215928daeedba495baa01a",
@@ -787,7 +787,7 @@
         "_internal/win32/_win32sysloader.pyd": "6becee5e15c921c2b5457cd6aff39e02b7540426fb3933b90801265ac60ef23b"
     },
     "file_sizes": {
-        "AstroBasics.exe": 7626034,
+        "AstroBasics.exe": 7626039,
         "libnovas.dll": 171520,
         "refresh_astrobasics.exe": 16706962,
         "_internal/animation.pyd": 711680,
@@ -812,7 +812,7 @@
         "_internal/custom_vargas.pyd": 485376,
         "_internal/dark_theme.qss": 8775,
         "_internal/discovery_dialog.pyd": 512512,
-        "_internal/entry.pyd": 2480640,
+        "_internal/entry.pyd": 2488320,
         "_internal/help_content.pyd": 481280,
         "_internal/kshaurakarma_engine.pyd": 414208,
         "_internal/libcrypto-3.dll": 6060280,
@@ -1570,5 +1570,5 @@
         "_internal/win32/win32print.pyd": 76288,
         "_internal/win32/_win32sysloader.pyd": 15872
     },
-    "signature": "M878OihaT3uanlbY64alq7g9c3TgMp20CM+761l1UgvyiWKdl0xsOIEe1cua8sUOvG+RWL8CzPjvrVkc3cSEAw=="
+    "signature": "QxeYI/fwyaTE0G8yCC/SD2GZI0jZo9WX7dsOLjO2FRhIrnSA5wq+3cCc47uyruwmXcSh9x9J5+jGQ21mQiWYCg=="
 }
