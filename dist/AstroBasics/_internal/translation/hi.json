@@ -6158,7 +6158,7 @@
     "Triyanga Mukha": "तिर्यंगमुख",
     "dynamic_settings_modules/interpretation_module.py": {
         "ACTIVE": "सक्रिय",
-        "AK": "आत्मकारक",
+        "AK": "AK",
         "Active Dashas (D)": "सक्रिय दशाएँ",
         "Active Vimshottari Lords": "सक्रिय विंशोत्तरी स्वामी",
         "Additive Dasha adjustment (±mod) when net Argala crosses the threshold.": "नेट अर्गला के सीमा पार करने पर दशा में जोड़-घटाव समायोजन",
@@ -6166,7 +6166,7 @@
         "Adds primary-varga occupant adjustments into the primary varga's individual score in the Divisional tab.": "डिवीज़नल टैब में मुख्य वर्ग के स्कोर में उसके ग्रहों का समायोजन जोड़ता है",
         "Adds the divisional house ruler's weighted score into each individual varga's score in the Divisional tab.": "डिवीज़नल टैब में हर वर्ग के स्कोर में भाव स्वामी का भारित स्कोर जोड़ता है",
         "Adjustment": "समायोजन",
-        "AmK": "अमात्यकारक",
+        "AmK": "AmK",
         "Antardasha Weight (AD)": "अंतर्दशा भार",
         "Applies 3°45' Ashtakavarga Kakshya sub-lord check to slow planet transits.": "धीमे ग्रहों के गोचर पर अष्टकवर्ग कक्ष्या उप-स्वामी जाँच लागू करता है",
         "Applies 4-tier Shadbala strength scoring for the house lord (and CSI when available).": "भाव स्वामी के लिए 4-स्तरीय षड्बल स्कोरिंग लागू करता है, उपलब्ध होने पर CSI सहित",
