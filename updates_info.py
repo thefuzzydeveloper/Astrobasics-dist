@@ -530,7 +530,7 @@ v1_7_87 = """
 		</p>
 	</div>
 """
-v1_7_97 = """
+v1_7_98 = """
 	<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;">
 		<h2 style="color: #2563EB; margin-bottom: 5px; margin-top: 0;">Whats changed?</h2>
 		<hr style="background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;">
@@ -541,6 +541,7 @@ v1_7_97 = """
 			<b style="color: #059669;">[+]</b> <b>Fixed file management (now modified charts are clearly shown with a dot)!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Fixed file open dialogue (now it remembers folder and sort prefernces)!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Added a backup manage!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Cleaned up options and enancements!</b><br>
 		</p>
 	</div>
 """
