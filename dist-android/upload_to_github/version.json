@@ -1,10 +1,10 @@
 {
-  "version": "v2026.12.29_1012",
-  "releaseNotes": ".",
+  "version": "v2026.12.29_1018",
+  "releaseNotes": "General bug fixes and performance enhancements.",
   "url": "https://raw.githubusercontent.com/thefuzzydeveloper/Astrobasics-dist/refs/heads/main/dist-android/upload_to_github/bundle.zip",
-  "checksum": "dacfd910f776bfded1a862a0e3843d0a20177a280c5f1aa857e4423b219238df",
-  "signature": "WUnOz5S50hVQNLPHjTHWugzMa7hqMwOvirtHpmDXBQP4PzorKKWxknNjzNbZLGxYBZnNxBQb3Kunkjim1jXSEAcG3NBFC23XATQQNWHf+Oyf1VFw+3XWZ/tVdCotV1SKom/7Z/cJbMiU0+fTQxvgD0FGBXETNvbqYu3hpZRNkTHyP8v+qWqyeSQye0cLFlRuXNcO1OMY1a7Lk03yhmrIlFY4GsvzLg2TTEFu0eOJeV2WuG03DOcyskpOAbyIjioRZkDDHVlYZbq8pRi/WsRlJ5pmPrj2tSuG8hXbFl3cLVNOdWOcwqQ5l9BNdvDC+3lf0KQp/RLT1wuhouV80s8qVg==",
+  "checksum": "6b26c910439756daf4983a9a04c6f92149a1aefcc2b53242f70f6c98e32930b9",
+  "signature": "C9d7R2/zO0sDzIPPTqGwX0luao1SwWRmTBqARAQYGN8N6Ba6DITLMrVxSG+fS/UnVM40XBxSBNcRORpJ5SSSXW0LvSFwiWszON8XMTSSaYjnAez7m5+N4uzTaNCgXoArmXCYFgQ+K9M7RIxaJvyanibdEc20kOmnlfPWSLnAW+47VMzcDVIfHXe8K4NkQmNxynHxzNSPW61HMR9Xz/by2KQayHNTnbZYU/LUdVvLwfWuTXMSF49zZrShwI/9AQMNKVrYnGEhIaFv1cjiOk8QcygR1/2654vpJuoykASQYvxgVyQRM30+r8PIuvmyxiQtys9PkhWDwY59spIvp/gv3A==",
   "websiteUrl": "https://thefuzzydeveloper.github.io/Astrobasics-website/",
   "requiresNativeUpdate": false,
-  "timestamp": 1798519352
+  "timestamp": 1798519733
 }
