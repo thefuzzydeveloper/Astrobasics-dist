@@ -1,9 +1,9 @@
 {
-    "version": "1.8.04",
-    "timestamp": 1798707676,
+    "version": "1.8.05",
+    "timestamp": 1798708167,
     "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added varahamihir dasha in dahsa studio!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added Bhava bala in sadabala studio!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added more configurable options in sadbala!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
-        "AstroBasics.exe": "57d79a73d74670a302481ed4e8ba134e57a2721b4380ac1d57b3a9e6de168671",
+        "AstroBasics.exe": "89489ab968fbe40779d4a3575e5dbd5ea49489821f5d84a2fdb088a816ce42e6",
         "libnovas.dll": "465821b2d3ab5528f76997f58237c602db235900e8ecce7de5c8cf44744ba4c4",
         "refresh_astrobasics.exe": "d8568bc2445a5a1c3b6d30d6ba671d59c0be1ca6e02a6399293f08c66e66883d",
         "_internal/animation.pyd": "e6c3e032182a86939f58f8f47a6c9d98941cfe7406a737c24aab61efc2087b87",
@@ -23,7 +23,7 @@
         "_internal/api-ms-win-crt-time-l1-1-0.dll": "62c84cda927c88f21e66cd2d5d9b733df2150fd8d307e038b34157dcea7c91b6",
         "_internal/api-ms-win-crt-utility-l1-1-0.dll": "0753a798e211e23c49f574677c2c7caf866685bda6d59ab68ba2d3743ecfd65e",
         "_internal/astro_engine.pyd": "10c70e4d3f5bd354859ffa04f2d4d8c386fca3b113d6716e6532b0b80ee39821",
-        "_internal/base_library.zip": "7fa15f013fbe19a19c4a56c14a6ecc34d28c127da34bd276308502c1919944f0",
+        "_internal/base_library.zip": "6f317fbe5715cee101bbfa66255b220f6fc632c821b52ec06fbcef1fe5c15072",
         "_internal/chart_renderer.pyd": "1e991076119f947a6841a78422ebef2490fea0c89bfa22b17d9575fb2ff0dec3",
         "_internal/custom_vargas.pyd": "5bcc7cdcfb7d0f42d217f5bd11e74941b9f16cb7c59a71e1dcb2045ea4806ebc",
         "_internal/dark_theme.qss": "9bac3a819c1e810be243f03a41743dbdd9004de7caf512d8e726f45fcb6db287",
@@ -89,7 +89,7 @@
         "_internal/dynamic_settings_modules/strength_module.pyd": "a5ddc50c85101614c77be7db8c2b24ef0ac4746d0da17e7122acaf9bc3ba5ba6",
         "_internal/dynamic_settings_modules/sudarshana_chakra.pyd": "e6010a766dac211d3f9177cb6f7fc5bc73ed2dc9f2a8aa3b5771c43f16c5fef6",
         "_internal/dynamic_settings_modules/transit_module.pyd": "de8a8d5ad8fa665f21c52360eb5fb6e90e2c3f1d508440dd727f989731bfcbb7",
-        "_internal/dynamic_settings_modules/varahamihir_dasha_module.pyd": "b5caf77993636a4ff91805cdd0a0373d8e1a5b3891035c62c175f687a3e286e2",
+        "_internal/dynamic_settings_modules/varahamihir_dasha_module.pyd": "09127f2d4e24be9ed4519e6963979c9dd5706aa2fbc3ad1e89d916cfcc3eb023",
         "_internal/dynamic_settings_modules/yoga_explorer_plugin.pyd": "6bf1bc4a7919e0ad2d79f9ea3bab1e6b6ed4e5e641cda7d46bfa42b2bc2ebac9",
         "_internal/dynamic_settings_modules/zz_logger_module.pyd": "3a6dd5c12e5a4d514ac43dbeb59fcb09acf5a1e4cad27847452a0368447cecbf",
         "_internal/dynamic_settings_modules/z_updater.pyd": "16921389a57e13520dee44e7b18ebb8b304661c568cb3902576b2dfd464b67ae",
@@ -790,7 +790,7 @@
         "_internal/win32/_win32sysloader.pyd": "6becee5e15c921c2b5457cd6aff39e02b7540426fb3933b90801265ac60ef23b"
     },
     "file_sizes": {
-        "AstroBasics.exe": 6945977,
+        "AstroBasics.exe": 6945981,
         "libnovas.dll": 171520,
         "refresh_astrobasics.exe": 16706962,
         "_internal/animation.pyd": 717824,
@@ -1576,5 +1576,5 @@
         "_internal/win32/win32process.pyd": 53760,
         "_internal/win32/_win32sysloader.pyd": 15872
     },
-    "signature": "bi2qFWYzq7refbgWxuLJQU/tHAT+JQz86B6ARAuaWo8tPqMDafYc4qUPmll+gP4JBZbehXgaBOiDH47vy81vAg=="
+    "signature": "0gWPWlki5Iip9sdvVIngBOfn8sgWyrqcTd3his5nI4BeBeEjYkWgkE0R3Vhz+QABweMUVvVrMjT4YBcPIREmCQ=="
 }
