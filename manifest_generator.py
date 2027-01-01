@@ -17,7 +17,7 @@ class C:
     CYAN    = "\033[96m"
     GRAY    = "\033[90m"
 
-KEYS_DIR = r"F:\Gaming\Dev\Godot\Requirements\WindowsExport\keys"
+KEYS_DIR = r"F:\Coding\source_codes\AstroBasics\Developer Keys"
 PRIV_KEY_PATH = os.path.join(KEYS_DIR, "ed25519_private.pem")
 PUB_KEY_PATH = os.path.join(KEYS_DIR, "ed25519_public.pem")
 

@@ -545,7 +545,7 @@ v1_7_99 = """
 		</p>
 	</div>
 """
-v1_8_05 = """
+v1_8_06 = """
 	<div style="font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;">
 		<h2 style="color: #2563EB; margin-bottom: 5px; margin-top: 0;">Whats changed?</h2>
 		<hr style="background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;">
@@ -553,6 +553,7 @@ v1_8_05 = """
 			<b style="color: #059669;">[+]</b> <b>Added varahamihir dasha in dahsa studio!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Added Bhava bala in sadabala studio!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Added more configurable options in sadbala!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Better installer, kindly perform a clean install for better installation!</b><br>
 		</p>
 	</div>
 """
