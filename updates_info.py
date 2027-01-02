@@ -550,11 +550,11 @@ v1_8_08 = """
 		<h2 style="color: #2563EB; margin-bottom: 5px; margin-top: 0;">Whats changed?</h2>
 		<hr style="background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;">
 		<p style="margin-bottom: 14px;">
-			<b style="color: #059669;">[+]</b> <b>Added varahamihir dasha in dahsa studio!</b><br>
-			<b style="color: #059669;">[+]</b> <b>Added Bhava bala in sadabala studio!</b><br>
-			<b style="color: #059669;">[+]</b> <b>Added more configurable options in sadbala!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Added Varahamihira Dasha in Dasha Studio!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Added Bhava Bala in Shadbala Studio!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Added more configurable options in Shadbala!</b><br>
 			<b style="color: #059669;">[+]</b> <b>Backup now includes custom tags/colors assigned to folders!</b><br>
-			<b style="color: #059669;">[+]</b> <b>Better installer, kindly perform a clean install for better installation!</b><br>
+			<b style="color: #059669;">[+]</b> <b>Better installer; kindly perform a clean install for a better installation!</b><br>
 		</p>
 	</div>
 """

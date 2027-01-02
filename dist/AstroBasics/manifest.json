@@ -1,7 +1,7 @@
 {
     "version": "1.8.08",
-    "timestamp": 1798875054,
-    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added varahamihir dasha in dahsa studio!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added Bhava bala in sadabala studio!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added more configurable options in sadbala!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Backup now includes custom tags/colors assigned to folders!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Better installer, kindly perform a clean install for better installation!</b><br>\n\t\t</p>\n\t</div>",
+    "timestamp": 1798875639,
+    "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added Varahamihira Dasha in Dasha Studio!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added Bhava Bala in Shadbala Studio!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added more configurable options in Shadbala!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Backup now includes custom tags/colors assigned to folders!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Better installer; kindly perform a clean install for a better installation!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
         "AstroBasics.exe": "5f27e72f9bf3096bae68cb26f34893273436b042d2f3c54761e1d1e484fd96e2",
         "libnovas.dll": "465821b2d3ab5528f76997f58237c602db235900e8ecce7de5c8cf44744ba4c4",
@@ -1576,5 +1576,5 @@
         "_internal/win32/win32process.pyd": 53760,
         "_internal/win32/_win32sysloader.pyd": 15872
     },
-    "signature": "5eqWrF/GMIanpfvUWmlFL83PyUtQGrxmeSQpev1SqkJgp4dr74EB/zh7TmYBWgjpobvCVtlvPwwq4qCJWF7/Bw=="
+    "signature": "M9oVrarmAK3hrSUZpUm5kM5f3+0XYBaJvOAXAEeZDBmHwU63yv5prMctYaqa23okmjGNYuGYl1XImSZj7PHkAg=="
 }
