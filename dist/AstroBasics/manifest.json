@@ -1,9 +1,9 @@
 {
-    "version": "1.8.07",
-    "timestamp": 1798873623,
+    "version": "1.8.08",
+    "timestamp": 1798875054,
     "changelog": "<div style=\"font-family: 'Segoe UI', Arial, sans-serif; color: #334155; line-height: 1.5; font-size: 13px;\">\n\t\t<h2 style=\"color: #2563EB; margin-bottom: 5px; margin-top: 0;\">Whats changed?</h2>\n\t\t<hr style=\"background-color: #CBD5E1; border: none; height: 1px; margin-bottom: 12px;\">\n\t\t<p style=\"margin-bottom: 14px;\">\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added varahamihir dasha in dahsa studio!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added Bhava bala in sadabala studio!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Added more configurable options in sadbala!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Backup now includes custom tags/colors assigned to folders!</b><br>\n\t\t\t<b style=\"color: #059669;\">[+]</b> <b>Better installer, kindly perform a clean install for better installation!</b><br>\n\t\t</p>\n\t</div>",
     "files": {
-        "AstroBasics.exe": "86ad8d5f021596357cdab9164fd4fc029eaa5255427b42b01f5654f8d5e76014",
+        "AstroBasics.exe": "5f27e72f9bf3096bae68cb26f34893273436b042d2f3c54761e1d1e484fd96e2",
         "libnovas.dll": "465821b2d3ab5528f76997f58237c602db235900e8ecce7de5c8cf44744ba4c4",
         "refresh_astrobasics.exe": "d8568bc2445a5a1c3b6d30d6ba671d59c0be1ca6e02a6399293f08c66e66883d",
         "_internal/animation.pyd": "e6c3e032182a86939f58f8f47a6c9d98941cfe7406a737c24aab61efc2087b87",
@@ -23,13 +23,13 @@
         "_internal/api-ms-win-crt-time-l1-1-0.dll": "62c84cda927c88f21e66cd2d5d9b733df2150fd8d307e038b34157dcea7c91b6",
         "_internal/api-ms-win-crt-utility-l1-1-0.dll": "0753a798e211e23c49f574677c2c7caf866685bda6d59ab68ba2d3743ecfd65e",
         "_internal/astro_engine.pyd": "10c70e4d3f5bd354859ffa04f2d4d8c386fca3b113d6716e6532b0b80ee39821",
-        "_internal/base_library.zip": "58febcf40072359b04b72083d55d001fd7d18ff972f38c38da19447d436fe545",
+        "_internal/base_library.zip": "7086517979c2bc6de35b349389e593269c4b7a20edb600df7fe1fd5ef064a229",
         "_internal/chart_renderer.pyd": "1e991076119f947a6841a78422ebef2490fea0c89bfa22b17d9575fb2ff0dec3",
         "_internal/custom_uninstall.pyd": "b42ec2e02331935c17b0eb165b02b3d4299c8faa8c5833b5fcec4665dacf380a",
         "_internal/custom_vargas.pyd": "5bcc7cdcfb7d0f42d217f5bd11e74941b9f16cb7c59a71e1dcb2045ea4806ebc",
         "_internal/dark_theme.qss": "9bac3a819c1e810be243f03a41743dbdd9004de7caf512d8e726f45fcb6db287",
         "_internal/discovery_dialog.pyd": "813928947dec13a03f9e36297733d4598b00808af459239f047f52b854b78d45",
-        "_internal/entry.pyd": "ed29dc1e7f23c9fc793d614f2a35c2a93769a919332b92b74963fe09c2073783",
+        "_internal/entry.pyd": "3e55ec13b92e5619dc6cd2d4acf11be9ae944706d4dd6f01de521954c52b53fc",
         "_internal/help_content.pyd": "765ed3d4fd546c03eeb8b1c75051afdb8db886401e1c44db3602a2188a44bcb8",
         "_internal/kshaurakarma_engine.pyd": "25b74ea9f7c634f29bc9eaa9a1049cc11df14a8a2f9cde74fd78fa26bb05b30a",
         "_internal/libcrypto-3.dll": "2e9c9fc7863e9eeb8bc5a75b6e149425fe89e55bd6215928daeedba495baa01a",
@@ -85,7 +85,7 @@
         "_internal/dynamic_settings_modules/numerology_module.pyd": "63b087dba38b464591a63e1206e27b454436198e870995c35ef97479f92cdabe",
         "_internal/dynamic_settings_modules/pdf_exporter_module.pyd": "6a05c05fdc6df705a8f32471d0318c5c71c06131bd2d33f0f8569fa006d50cd6",
         "_internal/dynamic_settings_modules/research_module.pyd": "c4aa4588e00e27638a2ed17bfd58d79d0d9f6098b23ec4e39d8536eeb678b983",
-        "_internal/dynamic_settings_modules/shadbal_module.pyd": "de2b07c21e46afee90c9a3206e2d2604214263622b2fbd2712504fb7cab45c05",
+        "_internal/dynamic_settings_modules/shadbal_module.pyd": "3449e4bc183b45e29b78dd28cfea8b9cbb1619e75d5a209ab0f54ab1acde78a9",
         "_internal/dynamic_settings_modules/strength_module.pyd": "a5ddc50c85101614c77be7db8c2b24ef0ac4746d0da17e7122acaf9bc3ba5ba6",
         "_internal/dynamic_settings_modules/sudarshana_chakra.pyd": "e6010a766dac211d3f9177cb6f7fc5bc73ed2dc9f2a8aa3b5771c43f16c5fef6",
         "_internal/dynamic_settings_modules/transit_module.pyd": "de8a8d5ad8fa665f21c52360eb5fb6e90e2c3f1d508440dd727f989731bfcbb7",
@@ -790,7 +790,7 @@
         "_internal/win32/_win32sysloader.pyd": "6becee5e15c921c2b5457cd6aff39e02b7540426fb3933b90801265ac60ef23b"
     },
     "file_sizes": {
-        "AstroBasics.exe": 6947646,
+        "AstroBasics.exe": 6947640,
         "libnovas.dll": 171520,
         "refresh_astrobasics.exe": 16706962,
         "_internal/animation.pyd": 717824,
@@ -816,7 +816,7 @@
         "_internal/custom_vargas.pyd": 485376,
         "_internal/dark_theme.qss": 8775,
         "_internal/discovery_dialog.pyd": 512512,
-        "_internal/entry.pyd": 2870784,
+        "_internal/entry.pyd": 2871296,
         "_internal/help_content.pyd": 481280,
         "_internal/kshaurakarma_engine.pyd": 414208,
         "_internal/libcrypto-3.dll": 6060280,
@@ -1576,5 +1576,5 @@
         "_internal/win32/win32process.pyd": 53760,
         "_internal/win32/_win32sysloader.pyd": 15872
     },
-    "signature": "79GAXKahKTMyeLRBEyAOuvRBiXLr+l6SqBCROY3RBlO5F+N5PxhsGMmM3UHvKPg/1M+rqnS16N0BpKUKTBMoDQ=="
+    "signature": "5eqWrF/GMIanpfvUWmlFL83PyUtQGrxmeSQpev1SqkJgp4dr74EB/zh7TmYBWgjpobvCVtlvPwwq4qCJWF7/Bw=="
 }
